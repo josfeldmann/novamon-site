@@ -19,6 +19,9 @@
       "abilities": [
         "DangerZone"
       ],
+      "passives": [
+        "shocking"
+      ],
       "moves": [
         "Tackle",
         "Growl",
@@ -29,7 +32,11 @@
         "voltSwap",
         "Nuzzle",
         "LeechSeed",
-        "Drain"
+        "Drain",
+        "stormStrikes",
+        "VineThrash",
+        "multidrain",
+        "SiphonStrikes"
       ],
       "evolutions": null,
       "resistances": [
@@ -117,7 +124,9 @@
       "title": "Static Llama",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 0,
+      "gridY": 0
     },
     "Voltcaya": {
       "monsterKey": "Voltcaya",
@@ -136,8 +145,10 @@
         "SPEED": 114.285713
       },
       "abilities": [
-        "shocking",
         "DangerZone"
+      ],
+      "passives": [
+        "shocking"
       ],
       "moves": [
         "Tackle",
@@ -149,7 +160,11 @@
         "voltSwap",
         "Nuzzle",
         "LeechSeed",
-        "Drain"
+        "Drain",
+        "stormStrikes",
+        "VineThrash",
+        "multidrain",
+        "SiphonStrikes"
       ],
       "evolutions": null,
       "resistances": [
@@ -237,7 +252,9 @@
       "title": "Static Llama",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 64,
+      "gridY": 0
     },
     "Voltpaca": {
       "monsterKey": "Voltpaca",
@@ -256,8 +273,11 @@
         "SPEED": 137.142853
       },
       "abilities": [
-        "shocking",
         "DangerZone"
+      ],
+      "passives": [
+        "shocking",
+        "multiTasker"
       ],
       "moves": [
         "Tackle",
@@ -269,7 +289,11 @@
         "voltSwap",
         "Nuzzle",
         "LeechSeed",
-        "Drain"
+        "Drain",
+        "stormStrikes",
+        "VineThrash",
+        "multidrain",
+        "SiphonStrikes"
       ],
       "evolutions": null,
       "resistances": [
@@ -357,7 +381,9 @@
       "title": "Static Llama",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 128,
+      "gridY": 0
     },
     "Ignilob": {
       "monsterKey": "Ignilob",
@@ -368,28 +394,34 @@
         "Water"
       ],
       "baseStats": {
-        "HP": 77.15746,
-        "ATTACK": 104.589165,
-        "DEFENSE": 102.801323,
-        "SPECIALATTACK": 131.4069,
-        "SPECIALDEFENSE": 66.1848,
-        "SPEED": 67.86037
+        "HP": 92.28362,
+        "ATTACK": 101.243362,
+        "DEFENSE": 99.5127258,
+        "SPECIALATTACK": 127.203209,
+        "SPECIALDEFENSE": 64.06755,
+        "SPEED": 65.68952
       },
       "abilities": [
         "DangerZone"
+      ],
+      "passives": [
+        "burnnotice"
       ],
       "moves": [
         "Tackle",
         "ArmorUp",
         "BubbleSpray",
         "FireSpray",
-        "SteamSplash",
+        "steamjet",
         "Cleanse",
         "FlameJet",
         "Bubble Barrage",
         "CleansingPulse",
         "Rain",
-        "Sun"
+        "Sun",
+        "ShellSmash",
+        "flamelance",
+        "steamblast"
       ],
       "evolutions": null,
       "resistances": [
@@ -477,7 +509,9 @@
       "title": "Steam Lobster",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 192,
+      "gridY": 0
     },
     "Cindclaw": {
       "monsterKey": "Cindclaw",
@@ -488,28 +522,34 @@
         "Water"
       ],
       "baseStats": {
-        "HP": 105.214722,
-        "ATTACK": 142.621582,
-        "DEFENSE": 140.183624,
-        "SPECIALATTACK": 179.191238,
-        "SPECIALDEFENSE": 90.252,
-        "SPEED": 92.5368652
+        "HP": 125.841309,
+        "ATTACK": 138.059128,
+        "DEFENSE": 135.699173,
+        "SPECIALATTACK": 173.458923,
+        "SPECIALDEFENSE": 87.3648453,
+        "SPEED": 89.57662
       },
       "abilities": [
         "DangerZone"
+      ],
+      "passives": [
+        "burnnotice"
       ],
       "moves": [
         "Tackle",
         "ArmorUp",
         "BubbleSpray",
         "FireSpray",
-        "SteamSplash",
+        "steamjet",
         "Cleanse",
         "FlameJet",
         "Bubble Barrage",
         "CleansingPulse",
         "Rain",
-        "Sun"
+        "Sun",
+        "ShellSmash",
+        "flamelance",
+        "steamblast"
       ],
       "evolutions": null,
       "resistances": [
@@ -597,7 +637,9 @@
       "title": "Steam Lobster",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 256,
+      "gridY": 0
     },
     "Cindcannon": {
       "monsterKey": "Cindcannon",
@@ -608,28 +650,35 @@
         "Water"
       ],
       "baseStats": {
-        "HP": 126.257668,
-        "ATTACK": 171.1459,
-        "DEFENSE": 168.220352,
-        "SPECIALATTACK": 215.02948,
-        "SPECIALDEFENSE": 108.3024,
-        "SPEED": 111.044235
+        "HP": 150.479126,
+        "ATTACK": 165.08902,
+        "DEFENSE": 152.46257,
+        "SPECIALATTACK": 195.311523,
+        "SPECIALDEFENSE": 129.543365,
+        "SPEED": 107.114365
       },
       "abilities": [
         "DangerZone"
+      ],
+      "passives": [
+        "burnnotice",
+        "Bloodthirsty"
       ],
       "moves": [
         "Tackle",
         "ArmorUp",
         "BubbleSpray",
         "FireSpray",
-        "SteamSplash",
+        "steamjet",
         "Cleanse",
         "FlameJet",
         "Bubble Barrage",
         "CleansingPulse",
         "Rain",
-        "Sun"
+        "Sun",
+        "ShellSmash",
+        "flamelance",
+        "steamblast"
       ],
       "evolutions": null,
       "resistances": [
@@ -717,7 +766,9 @@
       "title": "Steam Lobster",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 320,
+      "gridY": 0
     },
     "Lapiseal": {
       "monsterKey": "Lapiseal",
@@ -728,15 +779,19 @@
         "Rock"
       ],
       "baseStats": {
-        "HP": 66.0,
-        "ATTACK": 124.0,
-        "DEFENSE": 84.0,
-        "SPECIALATTACK": 121.0,
-        "SPECIALDEFENSE": 71.0,
-        "SPEED": 84.0
+        "HP": 116.657318,
+        "ATTACK": 108.9937,
+        "DEFENSE": 111.548241,
+        "SPECIALATTACK": 44.20111,
+        "SPECIALDEFENSE": 114.102776,
+        "SPEED": 54.49685
       },
       "abilities": [
-        "DangerZone"
+        "DangerZone",
+        "roughSkin"
+      ],
+      "passives": [
+        "SuperArmor"
       ],
       "moves": [
         "Tackle",
@@ -750,7 +805,11 @@
         "Snow Roll",
         "ArmorUp",
         "Sandstorm",
-        "Snow Roll"
+        "Snow Roll",
+        "Rest",
+        "stoneBreaker",
+        "glacierCrash",
+        "FreezeBreath"
       ],
       "evolutions": null,
       "resistances": [
@@ -842,7 +901,9 @@
       "title": "Rock Seal",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 384,
+      "gridY": 0
     },
     "Lapisula": {
       "monsterKey": "Lapisula",
@@ -853,15 +914,19 @@
         "Rock"
       ],
       "baseStats": {
-        "HP": 66.0,
-        "ATTACK": 124.0,
-        "DEFENSE": 84.0,
-        "SPECIALATTACK": 121.0,
-        "SPECIALDEFENSE": 71.0,
-        "SPEED": 84.0
+        "HP": 159.078171,
+        "ATTACK": 148.627777,
+        "DEFENSE": 152.111237,
+        "SPECIALATTACK": 60.2742424,
+        "SPECIALDEFENSE": 155.5947,
+        "SPEED": 74.31389
       },
       "abilities": [
-        "DangerZone"
+        "DangerZone",
+        "rockhead"
+      ],
+      "passives": [
+        "SuperArmor"
       ],
       "moves": [
         "Tackle",
@@ -875,7 +940,11 @@
         "Snow Roll",
         "ArmorUp",
         "Sandstorm",
-        "Snow Roll"
+        "Snow Roll",
+        "Rest",
+        "stoneBreaker",
+        "glacierCrash",
+        "FreezeBreath"
       ],
       "evolutions": null,
       "resistances": [
@@ -967,7 +1036,9 @@
       "title": "Rock Seal",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 448,
+      "gridY": 0
     },
     "Lapislion": {
       "monsterKey": "Lapislion",
@@ -978,15 +1049,19 @@
         "Rock"
       ],
       "baseStats": {
-        "HP": 66.0,
-        "ATTACK": 124.0,
-        "DEFENSE": 84.0,
-        "SPECIALATTACK": 121.0,
-        "SPECIALDEFENSE": 71.0,
-        "SPEED": 84.0
+        "HP": 188.26152,
+        "ATTACK": 161.014557,
+        "DEFENSE": 180.0165,
+        "SPECIALATTACK": 98.62142,
+        "SPECIALDEFENSE": 184.139,
+        "SPEED": 87.94698
       },
       "abilities": [
-        "DangerZone"
+        "DangerZone",
+        "rockhead"
+      ],
+      "passives": [
+        "roughSkin"
       ],
       "moves": [
         "Tackle",
@@ -1000,7 +1075,11 @@
         "Snow Roll",
         "ArmorUp",
         "Sandstorm",
-        "Snow Roll"
+        "Snow Roll",
+        "Rest",
+        "stoneBreaker",
+        "glacierCrash",
+        "FreezeBreath"
       ],
       "evolutions": null,
       "resistances": [
@@ -1092,7 +1171,9 @@
       "title": "Rock Seal",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 512,
+      "gridY": 0
     },
     "Jaylet": {
       "monsterKey": "Jaylet",
@@ -1114,6 +1195,7 @@
         "daunt",
         "guts"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "AirStrike",
@@ -1200,7 +1282,9 @@
       "title": "Blue Jay",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 576,
+      "gridY": 0
     },
     "Jinxlet": {
       "monsterKey": "Jinxlet",
@@ -1222,6 +1306,7 @@
         "daunt",
         "guts"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "AirStrike",
@@ -1308,7 +1393,9 @@
       "title": "Blue Jay",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 640,
+      "gridY": 0
     },
     "Cobaltalon": {
       "monsterKey": "Cobaltalon",
@@ -1330,6 +1417,7 @@
         "daunt",
         "guts"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "AirStrike",
@@ -1416,7 +1504,9 @@
       "title": "Blue Jay",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 704,
+      "gridY": 0
     },
     "Flitbat": {
       "monsterKey": "Flitbat",
@@ -1437,6 +1527,7 @@
       "abilities": [
         "DangerZone"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "AirStrike",
@@ -1533,7 +1624,9 @@
       "title": "Flame Bat",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 768,
+      "gridY": 0
     },
     "Noctiflare": {
       "monsterKey": "Noctiflare",
@@ -1554,6 +1647,7 @@
       "abilities": [
         "DangerZone"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "AirStrike",
@@ -1650,7 +1744,9 @@
       "title": "Flame Bat",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 832,
+      "gridY": 0
     },
     "Volcaroost": {
       "monsterKey": "Volcaroost",
@@ -1671,6 +1767,7 @@
       "abilities": [
         "DangerZone"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "AirStrike",
@@ -1767,7 +1864,9 @@
       "title": "Flame Bat",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 896,
+      "gridY": 0
     },
     "Rockitten": {
       "monsterKey": "Rockitten",
@@ -1789,6 +1888,7 @@
         "SuperArmor",
         "guts"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "StalactiteSpear",
@@ -1885,7 +1985,9 @@
       "title": "Rock Kat",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 960,
+      "gridY": 0
     },
     "Boulynx": {
       "monsterKey": "Boulynx",
@@ -1907,6 +2009,7 @@
         "SuperArmor",
         "guts"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "StalactiteSpear",
@@ -1999,7 +2102,9 @@
       "title": "Rock Kat",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": false,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 0,
+      "gridY": 64
     },
     "Rockat": {
       "monsterKey": "Rockat",
@@ -2021,6 +2126,7 @@
         "SuperArmor",
         "guts"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "StalactiteSpear",
@@ -2113,7 +2219,9 @@
       "title": "Rock Kat",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 64,
+      "gridY": 64
     },
     "Delichick": {
       "monsterKey": "Delichick",
@@ -2134,6 +2242,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "WaterTackle",
@@ -2232,7 +2341,9 @@
       "title": "Misty Crane",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 128,
+      "gridY": 64
     },
     "Herotint": {
       "monsterKey": "Herotint",
@@ -2253,6 +2364,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "WaterTackle",
@@ -2351,7 +2463,9 @@
       "title": "Misty Crane",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": false,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 192,
+      "gridY": 64
     },
     "Azuron": {
       "monsterKey": "Azuron",
@@ -2372,6 +2486,7 @@
       "abilities": [
         "rainshaman"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "WaterTackle",
@@ -2470,7 +2585,9 @@
       "title": "Misty Crane",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 256,
+      "gridY": 64
     },
     "Felichick": {
       "monsterKey": "Felichick",
@@ -2491,6 +2608,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "WaterTackle",
@@ -2593,7 +2711,9 @@
       "title": "Fighting Crane",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 320,
+      "gridY": 64
     },
     "Feerotint": {
       "monsterKey": "Feerotint",
@@ -2614,6 +2734,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "WaterTackle",
@@ -2716,7 +2837,9 @@
       "title": "Fighting Crane",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": false,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 384,
+      "gridY": 64
     },
     "Blancron": {
       "monsterKey": "Blancron",
@@ -2737,6 +2860,7 @@
       "abilities": [
         "shockImmunity"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "WaterTackle",
@@ -2839,7 +2963,9 @@
       "title": "Fighting Crane",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 448,
+      "gridY": 64
     },
     "Lambert": {
       "monsterKey": "Lambert",
@@ -2850,16 +2976,19 @@
         "Psy"
       ],
       "baseStats": {
-        "HP": 98.58491,
-        "ATTACK": 98.58491,
-        "DEFENSE": 88.20755,
-        "SPECIALATTACK": 129.71698,
-        "SPECIALDEFENSE": 77.8301849,
-        "SPEED": 57.07547
+        "HP": 102.0,
+        "ATTACK": 102.0,
+        "DEFENSE": 91.0,
+        "SPECIALATTACK": 117.0,
+        "SPECIALDEFENSE": 80.0,
+        "SPEED": 58.0
       },
       "abilities": [
         "MindFray",
         "chlorophyll"
+      ],
+      "passives": [
+        "HealMaster"
       ],
       "moves": [
         "Tackle",
@@ -2868,7 +2997,13 @@
         "PsiStrike",
         "Drain",
         "PoisonSting",
-        "PsiBlast"
+        "PsiBlast",
+        "Yawn",
+        "Disable",
+        "Psychic",
+        "multidrain",
+        "Dreamdrain",
+        "lifeSap"
       ],
       "evolutions": null,
       "resistances": [
@@ -2976,7 +3111,9 @@
       "title": "Grove Seedling",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 512,
+      "gridY": 64
     },
     "Legko": {
       "monsterKey": "Legko",
@@ -2987,16 +3124,19 @@
         "Psy"
       ],
       "baseStats": {
-        "HP": 134.43396,
-        "ATTACK": 134.43396,
-        "DEFENSE": 120.28302,
-        "SPECIALATTACK": 176.8868,
-        "SPECIALDEFENSE": 106.132072,
-        "SPEED": 77.8301849
+        "HP": 139.0,
+        "ATTACK": 139.0,
+        "DEFENSE": 124.0,
+        "SPECIALATTACK": 160.0,
+        "SPECIALDEFENSE": 109.0,
+        "SPEED": 79.0
       },
       "abilities": [
         "MindFray",
         "chlorophyll"
+      ],
+      "passives": [
+        "HealMaster"
       ],
       "moves": [
         "Tackle",
@@ -3005,7 +3145,13 @@
         "PsiStrike",
         "Drain",
         "PoisonSting",
-        "PsiBlast"
+        "PsiBlast",
+        "Yawn",
+        "Disable",
+        "Psychic",
+        "multidrain",
+        "Dreamdrain",
+        "lifeSap"
       ],
       "evolutions": null,
       "resistances": [
@@ -3113,7 +3259,9 @@
       "title": "Grove Snake",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": false,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 576,
+      "gridY": 64
     },
     "Moloch": {
       "monsterKey": "Moloch",
@@ -3124,16 +3272,19 @@
         "Psy"
       ],
       "baseStats": {
-        "HP": 164.05307,
-        "ATTACK": 164.05307,
-        "DEFENSE": 146.784317,
-        "SPECIALATTACK": 200.615891,
-        "SPECIALDEFENSE": 129.515564,
-        "SPEED": 94.97808
+        "HP": 177.0,
+        "ATTACK": 176.0,
+        "DEFENSE": 157.0,
+        "SPECIALATTACK": 202.0,
+        "SPECIALDEFENSE": 138.0,
+        "SPEED": 100.0
       },
       "abilities": [
-        "MindFray",
-        "chlorophyll"
+        "MindFray"
+      ],
+      "passives": [
+        "HealMaster",
+        "NightmareKing"
       ],
       "moves": [
         "Tackle",
@@ -3142,7 +3293,13 @@
         "PsiStrike",
         "Drain",
         "PoisonSting",
-        "PsiBlast"
+        "PsiBlast",
+        "Yawn",
+        "Disable",
+        "Psychic",
+        "multidrain",
+        "Dreamdrain",
+        "lifeSap"
       ],
       "evolutions": null,
       "resistances": [
@@ -3250,7 +3407,9 @@
       "title": "Grove Guardian",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 640,
+      "gridY": 64
     },
     "Sprigot": {
       "monsterKey": "Sprigot",
@@ -3261,17 +3420,18 @@
         "Psy"
       ],
       "baseStats": {
-        "HP": 98.58491,
-        "ATTACK": 98.58491,
-        "DEFENSE": 88.20755,
-        "SPECIALATTACK": 129.71698,
-        "SPECIALDEFENSE": 77.8301849,
-        "SPEED": 57.07547
+        "HP": 102.0,
+        "ATTACK": 102.0,
+        "DEFENSE": 91.0,
+        "SPECIALATTACK": 117.0,
+        "SPECIALDEFENSE": 80.0,
+        "SPEED": 58.0
       },
       "abilities": [
         "MindFray",
         "chlorophyll"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "RootStrike",
@@ -3367,7 +3527,9 @@
       "title": "Corrupted Root",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 704,
+      "gridY": 64
     },
     "Wiltvine": {
       "monsterKey": "Wiltvine",
@@ -3378,17 +3540,18 @@
         "Psy"
       ],
       "baseStats": {
-        "HP": 134.43396,
-        "ATTACK": 134.43396,
-        "DEFENSE": 120.28302,
-        "SPECIALATTACK": 176.8868,
-        "SPECIALDEFENSE": 106.132072,
-        "SPEED": 77.8301849
+        "HP": 139.0,
+        "ATTACK": 139.0,
+        "DEFENSE": 124.0,
+        "SPECIALATTACK": 160.0,
+        "SPECIALDEFENSE": 109.0,
+        "SPEED": 79.0
       },
       "abilities": [
         "MindFray",
         "chlorophyll"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "RootStrike",
@@ -3484,7 +3647,9 @@
       "title": "Corrupted Root",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": false,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 768,
+      "gridY": 64
     },
     "Hemlurk": {
       "monsterKey": "Hemlurk",
@@ -3495,17 +3660,18 @@
         "Psy"
       ],
       "baseStats": {
-        "HP": 164.05307,
-        "ATTACK": 164.05307,
-        "DEFENSE": 146.784317,
-        "SPECIALATTACK": 200.615891,
-        "SPECIALDEFENSE": 129.515564,
-        "SPEED": 94.97808
+        "HP": 177.0,
+        "ATTACK": 176.0,
+        "DEFENSE": 157.0,
+        "SPECIALATTACK": 202.0,
+        "SPECIALDEFENSE": 138.0,
+        "SPEED": 100.0
       },
       "abilities": [
         "MindFray",
         "chlorophyll"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "RootStrike",
@@ -3601,7 +3767,9 @@
       "title": "Corrupted Root",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 832,
+      "gridY": 64
     },
     "Rocksnek": {
       "monsterKey": "Rocksnek",
@@ -3622,6 +3790,7 @@
       "abilities": [
         "rockhead"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -3703,7 +3872,9 @@
       "title": "Magma Snake",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 896,
+      "gridY": 64
     },
     "Rockobra": {
       "monsterKey": "Rockobra",
@@ -3724,6 +3895,7 @@
       "abilities": [
         "rockhead"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -3805,7 +3977,9 @@
       "title": "Magma Snake",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 960,
+      "gridY": 64
     },
     "Budaye": {
       "monsterKey": "Budaye",
@@ -3826,6 +4000,7 @@
       "abilities": [
         "tech"
       ],
+      "passives": [],
       "moves": [
         "Growl",
         "Tackle",
@@ -3917,7 +4092,9 @@
       "title": "Friendly Lemur",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 0,
+      "gridY": 128
     },
     "Frondly": {
       "monsterKey": "Frondly",
@@ -3938,6 +4115,7 @@
       "abilities": [
         "tech"
       ],
+      "passives": [],
       "moves": [
         "Growl",
         "Tackle",
@@ -4029,7 +4207,9 @@
       "title": "Friendly Lemur",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 64,
+      "gridY": 128
     },
     "Larvug": {
       "monsterKey": "Larvug",
@@ -4050,6 +4230,7 @@
       "abilities": [
         "agile"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "StingSpray",
@@ -4127,7 +4308,9 @@
       "title": "Ancient Larva",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 128,
+      "gridY": 128
     },
     "Firomenis": {
       "monsterKey": "Firomenis",
@@ -4148,6 +4331,7 @@
       "abilities": [
         "agile"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "StingSpray",
@@ -4237,11 +4421,13 @@
       "title": "Ancient Moth",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 192,
+      "gridY": 128
     },
-    "Ardy": {
-      "monsterKey": "Ardy",
-      "monsterName": "Ardy",
+    "Aardy": {
+      "monsterKey": "Aardy",
+      "monsterName": "Aardy",
       "monsterID": 36,
       "monsterType": [
         "Ground",
@@ -4256,6 +4442,10 @@
         "SPEED": 81.0
       },
       "abilities": [
+        "Bloodthirsty",
+        "daunt"
+      ],
+      "passives": [
         "agile"
       ],
       "moves": [
@@ -4269,7 +4459,10 @@
         "RockRoll",
         "TakeDown",
         "LatchOn",
-        "Howl"
+        "SandRush",
+        "Pursuit",
+        "Quake Slam",
+        "Reckless Charge"
       ],
       "evolutions": null,
       "resistances": [
@@ -4313,12 +4506,12 @@
         "height": 100.0,
         "nodes": [
           {
-            "key": "Ardy",
+            "key": "Aardy",
             "x": 100.0,
             "y": 50.0
           },
           {
-            "key": "Aard",
+            "key": "Aardart",
             "x": 300.0,
             "y": 50.0
           }
@@ -4350,11 +4543,13 @@
       "title": "Quick Aardvark",
       "license": "CC-BY-SA-3.0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 256,
+      "gridY": 128
     },
-    "Aard": {
-      "monsterKey": "Aard",
-      "monsterName": "Aard",
+    "Aardart": {
+      "monsterKey": "Aardart",
+      "monsterName": "Aardart",
       "monsterID": 37,
       "monsterType": [
         "Ground",
@@ -4369,7 +4564,11 @@
         "SPEED": 115.0
       },
       "abilities": [
-        "sandrush"
+        "daunt"
+      ],
+      "passives": [
+        "agile",
+        "Bloodthirsty"
       ],
       "moves": [
         "Tackle",
@@ -4382,7 +4581,10 @@
         "RockRoll",
         "TakeDown",
         "LatchOn",
-        "Howl"
+        "SandRush",
+        "Pursuit",
+        "Quake Slam",
+        "Reckless Charge"
       ],
       "evolutions": null,
       "resistances": [
@@ -4426,12 +4628,12 @@
         "height": 100.0,
         "nodes": [
           {
-            "key": "Ardy",
+            "key": "Aardy",
             "x": 100.0,
             "y": 50.0
           },
           {
-            "key": "Aard",
+            "key": "Aardart",
             "x": 300.0,
             "y": 50.0
           }
@@ -4463,7 +4665,9 @@
       "title": "Quick Aardvark",
       "license": "CC-BY-SA-3.0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 320,
+      "gridY": 128
     },
     "Grubane": {
       "monsterKey": "Grubane",
@@ -4484,6 +4688,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -4564,7 +4769,9 @@
       "title": "Corrupted Weaver",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 384,
+      "gridY": 128
     },
     "Veiloon": {
       "monsterKey": "Veiloon",
@@ -4585,6 +4792,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -4665,7 +4873,9 @@
       "title": "Corrupted Coccoon",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 448,
+      "gridY": 128
     },
     "Silkshade": {
       "monsterKey": "Silkshade",
@@ -4686,6 +4896,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -4766,7 +4977,9 @@
       "title": "Corrupted Butterfly",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 512,
+      "gridY": 128
     },
     "Dreadrone": {
       "monsterKey": "Dreadrone",
@@ -4787,6 +5000,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -4867,7 +5081,9 @@
       "title": "Corrupted Drone",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 576,
+      "gridY": 128
     },
     "Chardy": {
       "monsterKey": "Chardy",
@@ -4888,6 +5104,7 @@
       "abilities": [
         "sandrush"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "Unnerve",
@@ -4988,7 +5205,9 @@
       "title": "Flame Aardvark",
       "license": "CC-BY-SA-3.0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 640,
+      "gridY": 128
     },
     "Chaard": {
       "monsterKey": "Chaard",
@@ -5009,6 +5228,7 @@
       "abilities": [
         "sandrush"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "Unnerve",
@@ -5109,7 +5329,9 @@
       "title": "Flame Aardvark",
       "license": "CC-BY-SA-3.0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 704,
+      "gridY": 128
     },
     "Dreed": {
       "monsterKey": "Dreed",
@@ -5130,6 +5352,7 @@
       "abilities": [
         "toxicskin"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "PoisonSting",
@@ -5234,7 +5457,9 @@
       "title": "Seed Lizard",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 768,
+      "gridY": 128
     },
     "Drout": {
       "monsterKey": "Drout",
@@ -5255,6 +5480,7 @@
       "abilities": [
         "toxicskin"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "PoisonSting",
@@ -5359,7 +5585,9 @@
       "title": "Seed Lizard",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": false,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 832,
+      "gridY": 128
     },
     "Dragalia": {
       "monsterKey": "Dragalia",
@@ -5380,6 +5608,7 @@
       "abilities": [
         "toxicskin"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "PoisonSting",
@@ -5484,7 +5713,9 @@
       "title": "Seed Lizard",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 896,
+      "gridY": 128
     },
     "Chillimp": {
       "monsterKey": "Chillimp",
@@ -5505,6 +5736,7 @@
       "abilities": [
         "punchpuller"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "Growl",
@@ -5586,7 +5818,9 @@
       "title": "Abominable Snowman",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 960,
+      "gridY": 128
     },
     "Cheti": {
       "monsterKey": "Cheti",
@@ -5607,6 +5841,7 @@
       "abilities": [
         "punchpuller"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "Growl",
@@ -5688,7 +5923,9 @@
       "title": "Abominable Snowman",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 0,
+      "gridY": 192
     },
     "Boltnu": {
       "monsterKey": "Boltnu",
@@ -5709,6 +5946,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "ShockSting",
@@ -5806,7 +6044,9 @@
       "title": "Repair Construct",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 64,
+      "gridY": 192
     },
     "Zagon": {
       "monsterKey": "Zagon",
@@ -5827,6 +6067,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "ShockSting",
@@ -5924,7 +6165,9 @@
       "title": "Repair Construct",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 128,
+      "gridY": 192
     },
     "Drashimi": {
       "monsterKey": "Drashimi",
@@ -5945,6 +6188,7 @@
       "abilities": [
         "guts"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "DinoClaw",
@@ -6045,7 +6289,9 @@
       "title": "Sushi Dog",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 192,
+      "gridY": 192
     },
     "Drushi": {
       "monsterKey": "Drushi",
@@ -6066,6 +6312,7 @@
       "abilities": [
         "guts"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "DinoClaw",
@@ -6166,7 +6413,9 @@
       "title": "Sushi Dog",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": false,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 256,
+      "gridY": 192
     },
     "Dragami": {
       "monsterKey": "Dragami",
@@ -6187,6 +6436,7 @@
       "abilities": [
         "guts"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "DinoClaw",
@@ -6291,7 +6541,9 @@
       "title": "Sushi Dog",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 320,
+      "gridY": 192
     },
     "Metesaur": {
       "monsterKey": "Metesaur",
@@ -6312,6 +6564,7 @@
       "abilities": [
         "rockhead"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FlameTackle",
@@ -6397,7 +6650,9 @@
       "title": "Winged Meteor",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 384,
+      "gridY": 192
     },
     "Meteodactly": {
       "monsterKey": "Meteodactly",
@@ -6418,6 +6673,7 @@
       "abilities": [
         "rockhead"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FlameTackle",
@@ -6503,7 +6759,9 @@
       "title": "Winged Meteor",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 448,
+      "gridY": 192
     },
     "Snock": {
       "monsterKey": "Snock",
@@ -6524,6 +6782,7 @@
       "abilities": [
         "prankster"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "DinoClaw",
@@ -6612,7 +6871,9 @@
       "title": "Costumed Dragon",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 512,
+      "gridY": 192
     },
     "Pythock": {
       "monsterKey": "Pythock",
@@ -6633,6 +6894,7 @@
       "abilities": [
         "prankster"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "DinoClaw",
@@ -6721,7 +6983,9 @@
       "title": "Costumed Dragon",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 576,
+      "gridY": 192
     },
     "Seltek": {
       "monsterKey": "Seltek",
@@ -6742,6 +7006,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "StalactiteSpear",
@@ -6819,7 +7084,9 @@
       "title": "Rock Scorpion",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 640,
+      "gridY": 192
     },
     "Selmatek": {
       "monsterKey": "Selmatek",
@@ -6840,6 +7107,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "StalactiteSpear",
@@ -6917,7 +7185,9 @@
       "title": "Rock Scorpion",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 704,
+      "gridY": 192
     },
     "Agnite": {
       "monsterKey": "Agnite",
@@ -6938,6 +7208,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -7042,7 +7313,9 @@
       "title": "Flame Lizard",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 768,
+      "gridY": 192
     },
     "Agnidon": {
       "monsterKey": "Agnidon",
@@ -7063,6 +7336,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -7167,7 +7441,9 @@
       "title": "Flame Lizard",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": false,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 832,
+      "gridY": 192
     },
     "Agnigon": {
       "monsterKey": "Agnigon",
@@ -7188,6 +7464,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -7292,7 +7569,9 @@
       "title": "Flame Lizard",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 896,
+      "gridY": 192
     },
     "Mewnuk": {
       "monsterKey": "Mewnuk",
@@ -7313,6 +7592,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "PoisonSting",
@@ -7404,7 +7684,9 @@
       "title": "Pride Cub",
       "license": "CC-BY-SA-3.0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 960,
+      "gridY": 192
     },
     "Miaownolith": {
       "monsterKey": "Miaownolith",
@@ -7425,6 +7707,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "PoisonSting",
@@ -7528,7 +7811,9 @@
       "title": "Pride Sentinel",
       "license": "CC-BY-SA-3.0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 0,
+      "gridY": 256
     },
     "Pyraminx": {
       "monsterKey": "Pyraminx",
@@ -7549,6 +7834,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "PoisonSting",
@@ -7628,7 +7914,9 @@
       "title": "Pride Matriach",
       "license": "CC-BY-SA-3.0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 64,
+      "gridY": 256
     },
     "Pyrominx": {
       "monsterKey": "Pyrominx",
@@ -7649,6 +7937,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "PoisonSting",
@@ -7732,7 +8021,9 @@
       "title": "Pride Hunter",
       "license": "CC-BY-SA-3.0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 128,
+      "gridY": 256
     },
     "Bigfin": {
       "monsterKey": "Bigfin",
@@ -7753,6 +8044,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "BubbleSpray",
@@ -7818,7 +8110,9 @@
       "title": "Island Whale",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": true,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 192,
+      "gridY": 256
     },
     "Sharpfin": {
       "monsterKey": "Sharpfin",
@@ -7839,6 +8133,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "BubbleSpray",
@@ -7904,7 +8199,9 @@
       "title": "Weed Shark",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": true,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 256,
+      "gridY": 256
     },
     "Grintot": {
       "monsterKey": "Grintot",
@@ -7924,6 +8221,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "PebblePulse",
@@ -8007,7 +8305,9 @@
       "title": "Rock Eater",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 320,
+      "gridY": 256
     },
     "Grinflare": {
       "monsterKey": "Grinflare",
@@ -8028,6 +8328,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "PebblePulse",
@@ -8111,7 +8412,9 @@
       "title": "Rock Eater",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 384,
+      "gridY": 256
     },
     "Grinshock": {
       "monsterKey": "Grinshock",
@@ -8132,6 +8435,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "PebblePulse",
@@ -8215,7 +8519,9 @@
       "title": "Rock Eater",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 448,
+      "gridY": 256
     },
     "Pondive": {
       "monsterKey": "Pondive",
@@ -8236,6 +8542,7 @@
       "abilities": [
         "Blubber"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "StingSpray",
@@ -8319,7 +8626,9 @@
       "title": "Pond Beetle",
       "license": "CC-BY-SA-3.0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 512,
+      "gridY": 256
     },
     "Divurf": {
       "monsterKey": "Divurf",
@@ -8340,6 +8649,7 @@
       "abilities": [
         "Blubber"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "StingSpray",
@@ -8423,7 +8733,9 @@
       "title": "Pond Beetle",
       "license": "CC-BY-SA-3.0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 576,
+      "gridY": 256
     },
     "Medikit": {
       "monsterKey": "Medikit",
@@ -8444,6 +8756,7 @@
       "abilities": [
         "healingaura"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "NormalWave",
@@ -8508,7 +8821,9 @@
       "title": "Nurse Cat",
       "license": "CC-BY-SA-3.0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 640,
+      "gridY": 256
     },
     "Doctsy": {
       "monsterKey": "Doctsy",
@@ -8529,6 +8844,7 @@
       "abilities": [
         "healingaura"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "NormalWave",
@@ -8593,7 +8909,9 @@
       "title": "Nurse Cat",
       "license": "CC-BY-SA-3.0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 704,
+      "gridY": 256
     },
     "Foillet": {
       "monsterKey": "Foillet",
@@ -8614,6 +8932,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "IronStrike",
@@ -8703,7 +9022,9 @@
       "title": "Steel Swan",
       "license": "CC-BY-SA-3.0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 768,
+      "gridY": 256
     },
     "Swanfoil": {
       "monsterKey": "Swanfoil",
@@ -8724,6 +9045,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "IronStrike",
@@ -8813,7 +9135,9 @@
       "title": "Steel Swan",
       "license": "CC-BY-SA-3.0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 832,
+      "gridY": 256
     },
     "Bumbulus": {
       "monsterKey": "Bumbulus",
@@ -8834,6 +9158,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "WindBlast",
@@ -8915,7 +9240,9 @@
       "title": "Cloud Wisp",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 896,
+      "gridY": 256
     },
     "Nimbulus": {
       "monsterKey": "Nimbulus",
@@ -8936,6 +9263,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "WindBlast",
@@ -9017,7 +9345,9 @@
       "title": "Cloud Wisp",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 960,
+      "gridY": 256
     },
     "Tadcool": {
       "monsterKey": "Tadcool",
@@ -9038,6 +9368,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "IceSpray",
@@ -9111,7 +9442,9 @@
       "title": "Frozen Tadpole",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 0,
+      "gridY": 320
     },
     "Fribbit": {
       "monsterKey": "Fribbit",
@@ -9132,6 +9465,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "IceSpray",
@@ -9205,7 +9539,9 @@
       "title": "Frozen Frog",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 64,
+      "gridY": 320
     },
     "Millil": {
       "monsterKey": "Millil",
@@ -9226,6 +9562,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "PoisonSting",
@@ -9303,7 +9640,9 @@
       "title": "Sneaky Millipede",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 128,
+      "gridY": 320
     },
     "Millisting": {
       "monsterKey": "Millisting",
@@ -9324,6 +9663,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "PoisonSting",
@@ -9401,7 +9741,9 @@
       "title": "Sneaky Millipede",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 192,
+      "gridY": 320
     },
     "Kelpup": {
       "monsterKey": "Kelpup",
@@ -9422,6 +9764,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "RootStrike",
@@ -9503,7 +9846,9 @@
       "title": "Living Seaweed",
       "license": "CC-BY-SA-3.0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 256,
+      "gridY": 320
     },
     "Reefrond": {
       "monsterKey": "Reefrond",
@@ -9524,6 +9869,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "RootStrike",
@@ -9605,7 +9951,9 @@
       "title": "Living Seaweed",
       "license": "CC-BY-SA-3.0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 320,
+      "gridY": 320
     },
     "Waysprite": {
       "monsterKey": "Waysprite",
@@ -9626,6 +9974,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "IceSpray",
@@ -9715,7 +10064,9 @@
       "title": "Snowflake",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 384,
+      "gridY": 320
     },
     "Agnesnow": {
       "monsterKey": "Agnesnow",
@@ -9736,6 +10087,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "IceSpray",
@@ -9821,7 +10173,9 @@
       "title": "Snow Angel",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": false,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 448,
+      "gridY": 320
     },
     "Seraphice": {
       "monsterKey": "Seraphice",
@@ -9842,6 +10196,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "IceSpray",
@@ -9927,7 +10282,9 @@
       "title": "Snow Angel",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 512,
+      "gridY": 320
     },
     "Demisnow": {
       "monsterKey": "Demisnow",
@@ -9948,6 +10305,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "IceSpray",
@@ -10037,7 +10395,9 @@
       "title": "Snow Imp",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": false,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 576,
+      "gridY": 320
     },
     "Lucifice": {
       "monsterKey": "Lucifice",
@@ -10058,6 +10418,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "IceSpray",
@@ -10147,7 +10508,9 @@
       "title": "Snow Demon",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 640,
+      "gridY": 320
     },
     "Potturney": {
       "monsterKey": "Potturney",
@@ -10168,6 +10531,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "Growth",
@@ -10240,7 +10604,9 @@
       "title": "Urn Spirit",
       "license": "CC-BY-SA-3.0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 704,
+      "gridY": 320
     },
     "Potturmeist": {
       "monsterKey": "Potturmeist",
@@ -10261,6 +10627,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "Growth",
@@ -10333,7 +10700,9 @@
       "title": "Urn Spirit",
       "license": "CC-BY-SA-3.0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 768,
+      "gridY": 320
     },
     "Polyrock": {
       "monsterKey": "Polyrock",
@@ -10354,6 +10723,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "LowKick",
@@ -10431,7 +10801,9 @@
       "title": "Rock Pupil",
       "license": "CC-BY-SA-3.0",
       "isFirstStage": true,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 832,
+      "gridY": 320
     },
     "Tweesher": {
       "monsterKey": "Tweesher",
@@ -10452,6 +10824,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "IceSpray",
@@ -10544,7 +10917,9 @@
       "title": "Frosty Hatchling",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 896,
+      "gridY": 320
     },
     "Heronquak": {
       "monsterKey": "Heronquak",
@@ -10565,6 +10940,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "IceSpray",
@@ -10657,7 +11033,9 @@
       "title": "Frosty Heron",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": false,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 960,
+      "gridY": 320
     },
     "Eaglace": {
       "monsterKey": "Eaglace",
@@ -10678,6 +11056,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "IceSpray",
@@ -10774,7 +11153,9 @@
       "title": "Frosty Eagle",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 0,
+      "gridY": 384
     },
     "Stonifly": {
       "monsterKey": "Stonifly",
@@ -10795,6 +11176,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "PebblePulse",
@@ -10879,7 +11261,9 @@
       "title": "Mosquito Fossil",
       "license": "CC-BY-SA-3.0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 64,
+      "gridY": 384
     },
     "Cocrune": {
       "monsterKey": "Cocrune",
@@ -10900,6 +11284,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "PebblePulse",
@@ -10984,7 +11369,9 @@
       "title": "Mosquito Fossil",
       "license": "CC-BY-SA-3.0",
       "isFirstStage": false,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 128,
+      "gridY": 384
     },
     "Runesquito": {
       "monsterKey": "Runesquito",
@@ -11005,6 +11392,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "PebblePulse",
@@ -11089,7 +11477,9 @@
       "title": "Mosquito Fossil",
       "license": "CC-BY-SA-3.0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 192,
+      "gridY": 384
     },
     "Sparepple": {
       "monsterKey": "Sparepple",
@@ -11110,6 +11500,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "LowKick",
@@ -11203,7 +11594,9 @@
       "title": "Acorn Ronin",
       "license": "CC-BY-SA-3.0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 256,
+      "gridY": 384
     },
     "Samurepple": {
       "monsterKey": "Samurepple",
@@ -11224,6 +11617,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "LowKick",
@@ -11317,7 +11711,9 @@
       "title": "Acorn Ronin",
       "license": "CC-BY-SA-3.0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 320,
+      "gridY": 384
     },
     "Forturtle": {
       "monsterKey": "Forturtle",
@@ -11337,6 +11733,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -11406,7 +11803,9 @@
       "title": "Prophet Tortoise",
       "license": "CC-BY-SA-3.0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 384,
+      "gridY": 384
     },
     "Prophetoise": {
       "monsterKey": "Prophetoise",
@@ -11427,6 +11826,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -11520,7 +11920,9 @@
       "title": "Prophet Tortoise",
       "license": "CC-BY-SA-3.0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 448,
+      "gridY": 384
     },
     "SLichen": {
       "monsterKey": "SLichen",
@@ -11541,6 +11943,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "SeedShot",
@@ -11610,7 +12013,9 @@
       "title": "Cave Slime",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 512,
+      "gridY": 384
     },
     "Glombroc": {
       "monsterKey": "Glombroc",
@@ -11631,6 +12036,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "SeedShot",
@@ -11700,7 +12106,9 @@
       "title": "Cave Slime",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 576,
+      "gridY": 384
     },
     "Uneye": {
       "monsterKey": "Uneye",
@@ -11721,6 +12129,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "SinisterPulse",
@@ -11778,7 +12187,9 @@
       "title": "Watcher",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 640,
+      "gridY": 384
     },
     "Lendos": {
       "monsterKey": "Lendos",
@@ -11799,6 +12210,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "SinisterPulse",
@@ -11856,7 +12268,9 @@
       "title": "Watcher",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 704,
+      "gridY": 384
     },
     "Boldersaur": {
       "monsterKey": "Boldersaur",
@@ -11877,6 +12291,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "StalactiteSpear",
@@ -11966,7 +12381,9 @@
       "title": "Boulder Dino",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 768,
+      "gridY": 384
     },
     "Fracture": {
       "monsterKey": "Fracture",
@@ -11987,6 +12404,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "StalactiteSpear",
@@ -12076,7 +12494,9 @@
       "title": "Boulder Dino",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 832,
+      "gridY": 384
     },
     "Mantite": {
       "monsterKey": "Mantite",
@@ -12097,6 +12517,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "IronStrike",
@@ -12182,7 +12603,9 @@
       "title": "Deadly Mantis",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 896,
+      "gridY": 384
     },
     "Galvascythe": {
       "monsterKey": "Galvascythe",
@@ -12203,6 +12626,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "IronStrike",
@@ -12288,7 +12712,9 @@
       "title": "Deadly Mantis",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 960,
+      "gridY": 384
     },
     "Mantobo": {
       "monsterKey": "Mantobo",
@@ -12309,6 +12735,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "BugCut",
@@ -12390,7 +12817,9 @@
       "title": "Frozen Mantis",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 0,
+      "gridY": 448
     },
     "Glaciascythe": {
       "monsterKey": "Glaciascythe",
@@ -12411,6 +12840,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "BugCut",
@@ -12492,7 +12922,9 @@
       "title": "Frozen Mantis",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 64,
+      "gridY": 448
     },
     "Swampu": {
       "monsterKey": "Swampu",
@@ -12513,6 +12945,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "WaterTackle",
@@ -12590,7 +13023,9 @@
       "title": "Bog Dog",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 128,
+      "gridY": 448
     },
     "Swamploom": {
       "monsterKey": "Swamploom",
@@ -12611,6 +13046,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "WaterTackle",
@@ -12688,7 +13124,9 @@
       "title": "Bog Dog",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 192,
+      "gridY": 448
     },
     "Blazu": {
       "monsterKey": "Blazu",
@@ -12709,6 +13147,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -12801,7 +13240,9 @@
       "title": "Magma Dog",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 256,
+      "gridY": 448
     },
     "Blazloom": {
       "monsterKey": "Blazloom",
@@ -12822,6 +13263,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -12914,7 +13356,9 @@
       "title": "Magma Dog",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 320,
+      "gridY": 448
     },
     "Shockshrew": {
       "monsterKey": "Shockshrew",
@@ -12925,21 +13369,28 @@
         "Poison"
       ],
       "baseStats": {
-        "HP": 91.0,
-        "ATTACK": 91.0,
-        "DEFENSE": 91.0,
-        "SPECIALATTACK": 91.0,
-        "SPECIALDEFENSE": 91.0,
-        "SPEED": 91.0
+        "HP": 97.0,
+        "ATTACK": 88.0,
+        "DEFENSE": 96.0,
+        "SPECIALATTACK": 86.0,
+        "SPECIALDEFENSE": 95.0,
+        "SPEED": 88.0
       },
       "abilities": [
-        "default"
+        "toxicskin"
+      ],
+      "passives": [
+        "shocking"
       ],
       "moves": [
         "Tackle",
         "ShockSting",
         "PoisonSting",
-        "Unnerve"
+        "Unnerve",
+        "Nuzzle",
+        "stormStrikes",
+        "toxicStrikes",
+        "Rest"
       ],
       "evolutions": null,
       "resistances": [
@@ -13016,7 +13467,9 @@
       "title": "Electric Porcupine",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 384,
+      "gridY": 448
     },
     "Shockupine": {
       "monsterKey": "Shockupine",
@@ -13027,21 +13480,29 @@
         "Poison"
       ],
       "baseStats": {
-        "HP": 211.704544,
-        "ATTACK": 115.568184,
-        "DEFENSE": 206.590912,
-        "SPECIALATTACK": 94.09091,
-        "SPECIALDEFENSE": 152.386368,
-        "SPEED": 119.659088
+        "HP": 167.0,
+        "ATTACK": 152.0,
+        "DEFENSE": 166.0,
+        "SPECIALATTACK": 148.0,
+        "SPECIALDEFENSE": 165.0,
+        "SPEED": 152.0
       },
       "abilities": [
-        "default"
+        "StatusMaster"
+      ],
+      "passives": [
+        "shocking",
+        "toxicskin"
       ],
       "moves": [
         "Tackle",
         "ShockSting",
         "PoisonSting",
-        "Unnerve"
+        "Unnerve",
+        "Nuzzle",
+        "stormStrikes",
+        "toxicStrikes",
+        "Rest"
       ],
       "evolutions": null,
       "resistances": [
@@ -13118,7 +13579,9 @@
       "title": "Electric Porcupine",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 448,
+      "gridY": 448
     },
     "Cindshrew": {
       "monsterKey": "Cindshrew",
@@ -13129,15 +13592,18 @@
         "Fire"
       ],
       "baseStats": {
-        "HP": 91.0,
-        "ATTACK": 91.0,
-        "DEFENSE": 91.0,
-        "SPECIALATTACK": 91.0,
-        "SPECIALDEFENSE": 91.0,
-        "SPEED": 91.0
+        "HP": 97.0,
+        "ATTACK": 88.0,
+        "DEFENSE": 96.0,
+        "SPECIALATTACK": 86.0,
+        "SPECIALDEFENSE": 95.0,
+        "SPEED": 88.0
       },
       "abilities": [
         "burnnotice"
+      ],
+      "passives": [
+        "shocking"
       ],
       "moves": [
         "Tackle",
@@ -13146,7 +13612,10 @@
         "Growl",
         "VoltRush",
         "ArmorUp",
-        "Nuzzle"
+        "Nuzzle",
+        "stormStrikes",
+        "FlameStrikes",
+        "Rest"
       ],
       "evolutions": null,
       "resistances": [
@@ -13235,7 +13704,9 @@
       "title": "Flaming Porcupine",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 512,
+      "gridY": 448
     },
     "Cindipine": {
       "monsterKey": "Cindipine",
@@ -13246,15 +13717,19 @@
         "Fire"
       ],
       "baseStats": {
-        "HP": 91.0,
-        "ATTACK": 91.0,
-        "DEFENSE": 91.0,
-        "SPECIALATTACK": 91.0,
-        "SPECIALDEFENSE": 91.0,
-        "SPEED": 91.0
+        "HP": 168.0,
+        "ATTACK": 152.0,
+        "DEFENSE": 166.0,
+        "SPECIALATTACK": 148.0,
+        "SPECIALDEFENSE": 164.0,
+        "SPEED": 152.0
       },
       "abilities": [
-        "default"
+        "StatusMaster"
+      ],
+      "passives": [
+        "burnnotice",
+        "shocking"
       ],
       "moves": [
         "Tackle",
@@ -13263,7 +13738,10 @@
         "Growl",
         "VoltRush",
         "ArmorUp",
-        "Nuzzle"
+        "Nuzzle",
+        "stormStrikes",
+        "FlameStrikes",
+        "Rest"
       ],
       "evolutions": null,
       "resistances": [
@@ -13352,7 +13830,9 @@
       "title": "Flaming Porcupine",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 576,
+      "gridY": 448
     },
     "Xylofish": {
       "monsterKey": "Xylofish",
@@ -13373,6 +13853,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "GearBlast",
@@ -13462,7 +13943,9 @@
       "title": "Xylophone Fish",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 640,
+      "gridY": 448
     },
     "BloatFish": {
       "monsterKey": "BloatFish",
@@ -13483,6 +13966,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "WaterTackle",
@@ -13559,7 +14043,9 @@
       "title": "Zombie Shark",
       "license": "CC-BY-SA-3.0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 704,
+      "gridY": 448
     },
     "Giraflux": {
       "monsterKey": "Giraflux",
@@ -13580,6 +14066,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "VoltRush",
@@ -13668,7 +14155,9 @@
       "title": "Mud Giraffe",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 768,
+      "gridY": 448
     },
     "Giralisk": {
       "monsterKey": "Giralisk",
@@ -13689,6 +14178,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "VoltRush",
@@ -13777,7 +14267,9 @@
       "title": "Mud Giraffe",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 832,
+      "gridY": 448
     },
     "Mauai": {
       "monsterKey": "Mauai",
@@ -13798,6 +14290,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "Growl"
@@ -13877,7 +14370,9 @@
       "title": "Scheming Advisor",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": true,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 896,
+      "gridY": 448
     },
     "Medushock": {
       "monsterKey": "Medushock",
@@ -13898,6 +14393,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "BubbleSpray",
@@ -13975,7 +14471,9 @@
       "title": "Sparking Jellyfish",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 960,
+      "gridY": 448
     },
     "Medusting": {
       "monsterKey": "Medusting",
@@ -13996,6 +14494,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "BubbleSpray",
@@ -14073,7 +14572,9 @@
       "title": "Sparking Jellyfish",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 0,
+      "gridY": 512
     },
     "Baoby": {
       "monsterKey": "Baoby",
@@ -14094,6 +14595,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "RootStrike",
@@ -14166,7 +14668,9 @@
       "title": "Dowsing Giraffe",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 64,
+      "gridY": 512
     },
     "Baobaraffe": {
       "monsterKey": "Baobaraffe",
@@ -14187,6 +14691,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "RootStrike",
@@ -14259,7 +14764,9 @@
       "title": "Dowsing Giraffe",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 128,
+      "gridY": 512
     },
     "Dandylion": {
       "monsterKey": "Dandylion",
@@ -14280,6 +14787,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -14353,7 +14861,9 @@
       "title": "Feline Flower",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": true,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 192,
+      "gridY": 512
     },
     "Goldstream": {
       "monsterKey": "Goldstream",
@@ -14374,6 +14884,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -14466,7 +14977,9 @@
       "title": "Steamy Goldfish",
       "license": "CC-BY-SA-3.0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 256,
+      "gridY": 512
     },
     "Goldscale": {
       "monsterKey": "Goldscale",
@@ -14487,6 +15000,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -14579,7 +15093,9 @@
       "title": "Steamy Goldfish",
       "license": "CC-BY-SA-3.0",
       "isFirstStage": false,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 320,
+      "gridY": 512
     },
     "Goldcind": {
       "monsterKey": "Goldcind",
@@ -14600,6 +15116,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -14696,7 +15213,9 @@
       "title": "Steamy Goldfish",
       "license": "CC-BY-SA-3.0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 384,
+      "gridY": 512
     },
     "Rootram": {
       "monsterKey": "Rootram",
@@ -14717,6 +15236,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "RootStrike",
@@ -14814,7 +15334,9 @@
       "title": "Plated Rhino",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 448,
+      "gridY": 512
     },
     "Barkhide": {
       "monsterKey": "Barkhide",
@@ -14835,6 +15357,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "RootStrike",
@@ -14932,7 +15455,9 @@
       "title": "Plated Rhino",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 512,
+      "gridY": 512
     },
     "Volcolt": {
       "monsterKey": "Volcolt",
@@ -14953,6 +15478,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FlameTackle",
@@ -15050,7 +15576,9 @@
       "title": "Flaming Pony",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 576,
+      "gridY": 512
     },
     "Volcavalry": {
       "monsterKey": "Volcavalry",
@@ -15071,6 +15599,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FlameTackle",
@@ -15168,7 +15697,9 @@
       "title": "Flaming Unicorn",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 640,
+      "gridY": 512
     },
     "Buzzbill": {
       "monsterKey": "Buzzbill",
@@ -15189,6 +15720,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "WaterTackle",
@@ -15294,7 +15826,9 @@
       "title": "Logger Platypus",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 704,
+      "gridY": 512
     },
     "Ironbill": {
       "monsterKey": "Ironbill",
@@ -15315,6 +15849,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "WaterTackle",
@@ -15420,7 +15955,9 @@
       "title": "Logger Platypus",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 768,
+      "gridY": 512
     },
     "parroot": {
       "monsterKey": "parroot",
@@ -15441,6 +15978,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "WaterTackle",
@@ -15526,7 +16064,9 @@
       "title": "Leafy Parrot",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 832,
+      "gridY": 512
     },
     "Parrolage": {
       "monsterKey": "Parrolage",
@@ -15547,6 +16087,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "WaterTackle",
@@ -15632,7 +16173,9 @@
       "title": "Leafy Parrot",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 896,
+      "gridY": 512
     },
     "sludguppy": {
       "monsterKey": "sludguppy",
@@ -15653,6 +16196,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "WaterTackle",
@@ -15730,7 +16274,9 @@
       "title": "Polluted Guppy",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 960,
+      "gridY": 512
     },
     "Sludgudge": {
       "monsterKey": "Sludgudge",
@@ -15751,6 +16297,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "WaterTackle",
@@ -15828,7 +16375,9 @@
       "title": "Polluted Guppy",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 0,
+      "gridY": 576
     },
     "merguppy": {
       "monsterKey": "merguppy",
@@ -15849,6 +16398,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "WaterTackle",
@@ -15938,7 +16488,9 @@
       "title": "Fairy Guppy",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 64,
+      "gridY": 576
     },
     "Muckmaid": {
       "monsterKey": "Muckmaid",
@@ -15959,6 +16511,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "WaterTackle",
@@ -16048,7 +16601,9 @@
       "title": "Fairy Guppy",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 128,
+      "gridY": 576
     },
     "dracicle": {
       "monsterKey": "dracicle",
@@ -16069,6 +16624,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "WaterTackle",
@@ -16161,7 +16717,9 @@
       "title": "Icicle Dino",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 192,
+      "gridY": 576
     },
     "Glacicle": {
       "monsterKey": "Glacicle",
@@ -16182,6 +16740,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "WaterTackle",
@@ -16274,7 +16833,9 @@
       "title": "Icicle Dino",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 256,
+      "gridY": 576
     },
     "Boreacicle": {
       "monsterKey": "Boreacicle",
@@ -16295,6 +16856,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "WaterTackle",
@@ -16387,7 +16949,9 @@
       "title": "Icicle Dino",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 320,
+      "gridY": 576
     },
     "Woolluff": {
       "monsterKey": "Woolluff",
@@ -16408,6 +16972,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "WaterTackle",
@@ -16477,7 +17042,9 @@
       "title": "Arctic Goat",
       "license": "CC-BY-SA-3.0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 384,
+      "gridY": 576
     },
     "Crankus": {
       "monsterKey": "Crankus",
@@ -16498,6 +17065,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "WaterTackle",
@@ -16567,7 +17135,9 @@
       "title": "Arctic Goat",
       "license": "CC-BY-SA-3.0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 448,
+      "gridY": 576
     },
     "Sootle": {
       "monsterKey": "Sootle",
@@ -16588,6 +17158,7 @@
       "abilities": [
         "rockhead"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -16681,7 +17252,9 @@
       "title": "Smog Snake",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 512,
+      "gridY": 576
     },
     "Coalbra": {
       "monsterKey": "Coalbra",
@@ -16702,6 +17275,7 @@
       "abilities": [
         "rockhead"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -16795,7 +17369,9 @@
       "title": "Smoke Snake",
       "license": "CC-BY-SA-4.0",
       "isFirstStage": false,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 576,
+      "gridY": 576
     },
     "Pallos": {
       "monsterKey": "Pallos",
@@ -16816,6 +17392,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -16885,7 +17462,9 @@
       "title": "Shocking Manul",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 640,
+      "gridY": 576
     },
     "Buzzolt": {
       "monsterKey": "Buzzolt",
@@ -16906,6 +17485,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -16987,7 +17567,9 @@
       "title": "Bolt Mosquito",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 704,
+      "gridY": 576
     },
     "Skeeta": {
       "monsterKey": "Skeeta",
@@ -17008,6 +17590,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -17089,7 +17672,9 @@
       "title": "Bolt Mosquito",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 768,
+      "gridY": 576
     },
     "Luchapede": {
       "monsterKey": "Luchapede",
@@ -17110,6 +17695,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -17171,7 +17757,9 @@
       "title": "Grappling Centipede",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 832,
+      "gridY": 576
     },
     "Vampede": {
       "monsterKey": "Vampede",
@@ -17192,6 +17780,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -17273,7 +17862,9 @@
       "title": "Venom Bull",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 896,
+      "gridY": 576
     },
     "Joltey": {
       "monsterKey": "Joltey",
@@ -17294,6 +17885,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -17371,7 +17963,9 @@
       "title": "Spark Roo",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 960,
+      "gridY": 576
     },
     "Joltjab": {
       "monsterKey": "Joltjab",
@@ -17392,6 +17986,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -17469,7 +18064,9 @@
       "title": "Spark Roo",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 0,
+      "gridY": 640
     },
     "Maceodon": {
       "monsterKey": "Maceodon",
@@ -17490,6 +18087,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -17567,7 +18165,9 @@
       "title": "Dino Mace",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 64,
+      "gridY": 640
     },
     "Jocty": {
       "monsterKey": "Jocty",
@@ -17588,6 +18188,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -17665,7 +18266,9 @@
       "title": "Death Roo",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 128,
+      "gridY": 640
     },
     "Shadowbox": {
       "monsterKey": "Shadowbox",
@@ -17686,6 +18289,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -17759,7 +18363,9 @@
       "title": "Death Roo",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 192,
+      "gridY": 640
     },
     "Pengling": {
       "monsterKey": "Pengling",
@@ -17780,6 +18386,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -17855,7 +18462,9 @@
       "title": "Solitary Penguin",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 256,
+      "gridY": 640
     },
     "Tideroy": {
       "monsterKey": "Tideroy",
@@ -17876,6 +18485,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -17967,7 +18577,9 @@
       "title": "Penguin Monk",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 320,
+      "gridY": 640
     },
     "Darkroy": {
       "monsterKey": "Darkroy",
@@ -17988,6 +18600,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -18063,7 +18676,9 @@
       "title": "Solitary Penguin",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 384,
+      "gridY": 640
     },
     "Brambush": {
       "monsterKey": "Brambush",
@@ -18084,6 +18699,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -18169,7 +18785,9 @@
       "title": "Bush Spider",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 448,
+      "gridY": 640
     },
     "Finip": {
       "monsterKey": "Finip",
@@ -18190,6 +18808,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -18259,7 +18878,9 @@
       "title": "Dolphin Seal",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 512,
+      "gridY": 640
     },
     "Leviatide": {
       "monsterKey": "Leviatide",
@@ -18280,6 +18901,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -18349,7 +18971,9 @@
       "title": "Shark Seal",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 576,
+      "gridY": 640
     },
     "Frillbud": {
       "monsterKey": "Frillbud",
@@ -18370,6 +18994,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -18459,7 +19084,9 @@
       "title": "Floral Dino",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 640,
+      "gridY": 640
     },
     "Frondrake": {
       "monsterKey": "Frondrake",
@@ -18480,6 +19107,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -18569,7 +19197,9 @@
       "title": "Floral Dino",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 704,
+      "gridY": 640
     },
     "Tarpup": {
       "monsterKey": "Tarpup",
@@ -18590,6 +19220,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -18675,7 +19306,9 @@
       "title": "Tar Croc",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 768,
+      "gridY": 640
     },
     "Swampit": {
       "monsterKey": "Swampit",
@@ -18696,6 +19329,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -18781,7 +19415,9 @@
       "title": "Tar Croc",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 832,
+      "gridY": 640
     },
     "Moonlarva": {
       "monsterKey": "Moonlarva",
@@ -18802,6 +19438,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -18881,7 +19518,9 @@
       "title": "Lunar Moth",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 896,
+      "gridY": 640
     },
     "Moonarch": {
       "monsterKey": "Moonarch",
@@ -18902,6 +19541,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -18981,7 +19621,9 @@
       "title": "Lunar Moth",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 960,
+      "gridY": 640
     },
     "Mothwick": {
       "monsterKey": "Mothwick",
@@ -19002,6 +19644,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -19089,7 +19732,9 @@
       "title": "Candle Moth",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 0,
+      "gridY": 704
     },
     "Sparkit": {
       "monsterKey": "Sparkit",
@@ -19110,6 +19755,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -19187,7 +19833,9 @@
       "title": "Sparking Tiger",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 64,
+      "gridY": 704
     },
     "Stormane": {
       "monsterKey": "Stormane",
@@ -19208,6 +19856,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -19289,7 +19938,9 @@
       "title": "Sparking Tiger",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 128,
+      "gridY": 704
     },
     "Orbacle": {
       "monsterKey": "Orbacle",
@@ -19310,6 +19961,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -19383,7 +20035,9 @@
       "title": "Fortune Dragon",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 192,
+      "gridY": 704
     },
     "Zenkong": {
       "monsterKey": "Zenkong",
@@ -19404,6 +20058,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -19453,7 +20108,9 @@
       "title": "Mystic Monkey",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 256,
+      "gridY": 704
     },
     "Axling": {
       "monsterKey": "Axling",
@@ -19474,6 +20131,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -19563,7 +20221,9 @@
       "title": "Axe Cassowary",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 320,
+      "gridY": 704
     },
     "Axowarry": {
       "monsterKey": "Axowarry",
@@ -19584,6 +20244,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -19673,7 +20334,9 @@
       "title": "Axe Cassowary",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 384,
+      "gridY": 704
     },
     "Gravadillo": {
       "monsterKey": "Gravadillo",
@@ -19694,6 +20357,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -19771,7 +20435,9 @@
       "title": "Telekinetic Armadillo",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 448,
+      "gridY": 704
     },
     "Soarus": {
       "monsterKey": "Soarus",
@@ -19792,6 +20458,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -19881,7 +20548,9 @@
       "title": "Weather Dragon",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 512,
+      "gridY": 704
     },
     "Cloudrake": {
       "monsterKey": "Cloudrake",
@@ -19902,6 +20571,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -19991,7 +20661,9 @@
       "title": "Weather Dragon",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 576,
+      "gridY": 704
     },
     "Molehog": {
       "monsterKey": "Molehog",
@@ -20012,6 +20684,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -20104,7 +20777,9 @@
       "title": "Burrowing Hedgehog",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 640,
+      "gridY": 704
     },
     "Quilljet": {
       "monsterKey": "Quilljet",
@@ -20125,6 +20800,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -20217,7 +20893,9 @@
       "title": "Gliding Hedgehog",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 704,
+      "gridY": 704
     },
     "Drillzer": {
       "monsterKey": "Drillzer",
@@ -20238,6 +20916,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -20342,7 +21021,9 @@
       "title": "Brawny Hedgehog",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 768,
+      "gridY": 704
     },
     "Pinefawn": {
       "monsterKey": "Pinefawn",
@@ -20363,6 +21044,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -20456,7 +21138,9 @@
       "title": "Pine Reindeer",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 832,
+      "gridY": 704
     },
     "Everhorn": {
       "monsterKey": "Everhorn",
@@ -20477,6 +21161,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -20570,7 +21255,9 @@
       "title": "Pine Reindeer",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 896,
+      "gridY": 704
     },
     "Mammelt": {
       "monsterKey": "Mammelt",
@@ -20591,6 +21278,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -20668,7 +21356,9 @@
       "title": "Magma Mammoth",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 960,
+      "gridY": 704
     },
     "Magmatusk": {
       "monsterKey": "Magmatusk",
@@ -20689,6 +21379,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -20766,7 +21457,9 @@
       "title": "Magma Mammoth",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 0,
+      "gridY": 768
     },
     "Shivkit": {
       "monsterKey": "Shivkit",
@@ -20787,6 +21480,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -20872,7 +21566,9 @@
       "title": "Steel Sabretooth",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 64,
+      "gridY": 768
     },
     "Saber": {
       "monsterKey": "Saber",
@@ -20893,6 +21589,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -20978,7 +21675,9 @@
       "title": "Steel Sabretooth",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 128,
+      "gridY": 768
     },
     "Owlite": {
       "monsterKey": "Owlite",
@@ -20999,6 +21698,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -21080,7 +21780,9 @@
       "title": "Mystic Owl",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 192,
+      "gridY": 768
     },
     "Astraloon": {
       "monsterKey": "Astraloon",
@@ -21101,6 +21803,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -21182,7 +21885,9 @@
       "title": "Mystic Owl",
       "license": "CC-BY-SA-3.0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 256,
+      "gridY": 768
     },
     "Puffrog": {
       "monsterKey": "Puffrog",
@@ -21203,6 +21908,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -21288,7 +21994,9 @@
       "title": "Gas Frog",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 320,
+      "gridY": 768
     },
     "Croakloud": {
       "monsterKey": "Croakloud",
@@ -21309,6 +22017,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -21394,7 +22103,9 @@
       "title": "Gassy Frog",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 384,
+      "gridY": 768
     },
     "Gnashy": {
       "monsterKey": "Gnashy",
@@ -21415,6 +22126,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -21496,7 +22208,9 @@
       "title": "Frosty Hyena",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 448,
+      "gridY": 768
     },
     "Mangefrost": {
       "monsterKey": "Mangefrost",
@@ -21517,6 +22231,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -21598,7 +22313,9 @@
       "title": "Frosty Hyena",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 512,
+      "gridY": 768
     },
     "Geknin": {
       "monsterKey": "Geknin",
@@ -21619,6 +22336,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -21704,7 +22422,9 @@
       "title": "Ninja Lizard",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 576,
+      "gridY": 768
     },
     "Toxikage": {
       "monsterKey": "Toxikage",
@@ -21725,6 +22445,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -21810,7 +22531,9 @@
       "title": "Ninja Lizard",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 640,
+      "gridY": 768
     },
     "Stego": {
       "monsterKey": "Stego",
@@ -21831,6 +22554,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -21920,7 +22644,9 @@
       "title": "Stormy Stegosaurus",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 704,
+      "gridY": 768
     },
     "Nimbusaur": {
       "monsterKey": "Nimbusaur",
@@ -21941,6 +22667,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -22030,7 +22757,9 @@
       "title": "Stormy Stegosaurus",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 768,
+      "gridY": 768
     },
     "Fuzzfly": {
       "monsterKey": "Fuzzfly",
@@ -22051,6 +22780,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -22132,7 +22862,9 @@
       "title": "Moth Dragon",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 832,
+      "gridY": 768
     },
     "Flutterwing": {
       "monsterKey": "Flutterwing",
@@ -22153,6 +22885,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -22234,7 +22967,9 @@
       "title": "Moth Dragon",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 896,
+      "gridY": 768
     },
     "Dreadguard": {
       "monsterKey": "Dreadguard",
@@ -22255,6 +22990,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -22336,7 +23072,9 @@
       "title": "Haunted Armor",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 960,
+      "gridY": 768
     },
     "Squabbit": {
       "monsterKey": "Squabbit",
@@ -22357,6 +23095,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -22446,7 +23185,9 @@
       "title": "Soldier Bunny",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 0,
+      "gridY": 832
     },
     "Legionhare": {
       "monsterKey": "Legionhare",
@@ -22467,6 +23208,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -22556,7 +23298,9 @@
       "title": "Soldier Bunny",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 64,
+      "gridY": 832
     },
     "Barba": {
       "monsterKey": "Barba",
@@ -22577,6 +23321,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -22662,7 +23407,9 @@
       "title": "Barbed Manta",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 128,
+      "gridY": 832
     },
     "Barbosa": {
       "monsterKey": "Barbosa",
@@ -22683,6 +23430,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -22768,7 +23516,9 @@
       "title": "Barbed Manta",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 192,
+      "gridY": 832
     },
     "Sancada": {
       "monsterKey": "Sancada",
@@ -22789,6 +23539,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -22866,7 +23617,9 @@
       "title": "Sand Cicada",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 256,
+      "gridY": 832
     },
     "Scarabust": {
       "monsterKey": "Scarabust",
@@ -22887,6 +23640,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -22964,7 +23718,9 @@
       "title": "Sand Cicada",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 320,
+      "gridY": 832
     },
     "Camdune": {
       "monsterKey": "Camdune",
@@ -22985,6 +23741,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -23078,7 +23835,9 @@
       "title": "Camel Mystic",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 384,
+      "gridY": 832
     },
     "Camirage": {
       "monsterKey": "Camirage",
@@ -23099,6 +23858,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -23192,7 +23952,9 @@
       "title": "Camel Mystic",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 448,
+      "gridY": 832
     },
     "Crustal": {
       "monsterKey": "Crustal",
@@ -23213,6 +23975,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -23282,7 +24045,9 @@
       "title": "Gem Hermit",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 512,
+      "gridY": 832
     },
     "cactyke": {
       "monsterKey": "cactyke",
@@ -23303,6 +24068,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -23388,7 +24154,9 @@
       "title": "Cactus Scorpion",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 576,
+      "gridY": 832
     },
     "Scoprout": {
       "monsterKey": "Scoprout",
@@ -23409,6 +24177,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -23494,7 +24263,9 @@
       "title": "Cactus Scorpion",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 640,
+      "gridY": 832
     },
     "Oranagi": {
       "monsterKey": "Oranagi",
@@ -23515,6 +24286,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -23584,7 +24356,9 @@
       "title": "Camel Mystic",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 704,
+      "gridY": 832
     },
     "Hammerpult": {
       "monsterKey": "Hammerpult",
@@ -23605,6 +24379,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -23698,7 +24473,9 @@
       "title": "Mountain Shark",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 768,
+      "gridY": 832
     },
     "Landshark": {
       "monsterKey": "Landshark",
@@ -23719,6 +24496,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -23812,7 +24590,9 @@
       "title": "Mountain Shark",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 832,
+      "gridY": 832
     },
     "Ferralisk": {
       "monsterKey": "Ferralisk",
@@ -23833,6 +24613,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -23922,7 +24703,9 @@
       "title": "Mechanical Worm",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 896,
+      "gridY": 832
     },
     "Psyteor": {
       "monsterKey": "Psyteor",
@@ -23943,6 +24726,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -24012,7 +24796,9 @@
       "title": "Grazing Asteroid",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 960,
+      "gridY": 832
     },
     "Porcelung": {
       "monsterKey": "Porcelung",
@@ -24033,6 +24819,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -24110,7 +24897,9 @@
       "title": "Pottery Dragon",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 0,
+      "gridY": 896
     },
     "Ceralung": {
       "monsterKey": "Ceralung",
@@ -24131,6 +24920,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -24208,7 +24998,9 @@
       "title": "Pottery Dragon",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 64,
+      "gridY": 896
     },
     "Gorgite": {
       "monsterKey": "Gorgite",
@@ -24229,6 +25021,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -24310,7 +25103,9 @@
       "title": "Statue Snake",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 128,
+      "gridY": 896
     },
     "Veilora": {
       "monsterKey": "Veilora",
@@ -24331,6 +25126,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -24412,7 +25208,9 @@
       "title": "Statue Snake",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 192,
+      "gridY": 896
     },
     "Belial": {
       "monsterKey": "Belial",
@@ -24433,6 +25231,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -24518,7 +25317,9 @@
       "title": "Gargoyle Imp",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 256,
+      "gridY": 896
     },
     "Belgoyle": {
       "monsterKey": "Belgoyle",
@@ -24539,6 +25340,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -24624,7 +25426,9 @@
       "title": "Gargoyle Imp",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 320,
+      "gridY": 896
     },
     "Lupup": {
       "monsterKey": "Lupup",
@@ -24644,6 +25448,7 @@
       "abilities": [
         "Toothy"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "Bite",
@@ -24680,7 +25485,9 @@
       "title": "Wolf Cub",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": false
+      "isFinalStage": false,
+      "gridX": 384,
+      "gridY": 896
     },
     "Buzzulf": {
       "monsterKey": "Buzzulf",
@@ -24701,6 +25508,7 @@
       "abilities": [
         "tech"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "Bite",
@@ -24753,7 +25561,9 @@
       "title": "Drone Wolf",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 448,
+      "gridY": 896
     },
     "Fangulf": {
       "monsterKey": "Fangulf",
@@ -24774,6 +25584,7 @@
       "abilities": [
         "Toothy"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "Bite",
@@ -24834,7 +25645,9 @@
       "title": "Shark Wolf",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 512,
+      "gridY": 896
     },
     "Blitzulf": {
       "monsterKey": "Blitzulf",
@@ -24855,6 +25668,7 @@
       "abilities": [
         "Toothy"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "Bite",
@@ -24923,7 +25737,9 @@
       "title": "Blazing Wolf",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 576,
+      "gridY": 896
     },
     "Ramulf": {
       "monsterKey": "Ramulf",
@@ -24944,6 +25760,7 @@
       "abilities": [
         "Toothy"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "Bite",
@@ -24996,7 +25813,9 @@
       "title": "Mountain Wolf",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 640,
+      "gridY": 896
     },
     "Fenrulf": {
       "monsterKey": "Fenrulf",
@@ -25017,6 +25836,7 @@
       "abilities": [
         "Toothy"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "Bite",
@@ -25069,7 +25889,9 @@
       "title": "Glacial Husky",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 704,
+      "gridY": 896
     },
     "Brulf": {
       "monsterKey": "Brulf",
@@ -25090,6 +25912,7 @@
       "abilities": [
         "Toothy"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "Bite",
@@ -25146,7 +25969,9 @@
       "title": "Lucha Wolf",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 768,
+      "gridY": 896
     },
     "Cerbulf": {
       "monsterKey": "Cerbulf",
@@ -25167,6 +25992,7 @@
       "abilities": [
         "Toothy"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "Bite",
@@ -25215,7 +26041,9 @@
       "title": "Corrupted Wolf",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 832,
+      "gridY": 896
     },
     "Sylvulf": {
       "monsterKey": "Sylvulf",
@@ -25236,6 +26064,7 @@
       "abilities": [
         "Toothy"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "Bite",
@@ -25308,7 +26137,9 @@
       "title": "Guardian Wolf",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 896,
+      "gridY": 896
     },
     "Raptulf": {
       "monsterKey": "Raptulf",
@@ -25329,6 +26160,7 @@
       "abilities": [
         "Toothy"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "Bite",
@@ -25393,7 +26225,9 @@
       "title": "Raptor Wolf",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 960,
+      "gridY": 896
     },
     "Mystikulf": {
       "monsterKey": "Mystikulf",
@@ -25414,6 +26248,7 @@
       "abilities": [
         "Toothy"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "Bite",
@@ -25458,7 +26293,9 @@
       "title": "Mystic Wolf",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 0,
+      "gridY": 960
     },
     "Shibastion": {
       "monsterKey": "Shibastion",
@@ -25479,6 +26316,7 @@
       "abilities": [
         "Toothy"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "Bite",
@@ -25555,7 +26393,9 @@
       "title": "Sentry Wolf",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 64,
+      "gridY": 960
     },
     "Burrulf": {
       "monsterKey": "Burrulf",
@@ -25576,6 +26416,7 @@
       "abilities": [
         "Toothy"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "Bite",
@@ -25640,7 +26481,9 @@
       "title": "Mole Wolf",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 128,
+      "gridY": 960
     },
     "Sprulf": {
       "monsterKey": "Sprulf",
@@ -25661,6 +26504,7 @@
       "abilities": [
         "Toothy"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "Bite",
@@ -25709,7 +26553,9 @@
       "title": "Mushroom Wolf",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 192,
+      "gridY": 960
     },
     "Serulph": {
       "monsterKey": "Serulph",
@@ -25730,6 +26576,7 @@
       "abilities": [
         "Toothy"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "Bite",
@@ -25786,7 +26633,9 @@
       "title": "Angel Wolf",
       "license": "CC0",
       "isFirstStage": false,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 256,
+      "gridY": 960
     },
     "Sylphawn": {
       "monsterKey": "Sylphawn",
@@ -25807,6 +26656,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "Rob",
@@ -25892,7 +26742,9 @@
       "title": "Forest Guardian",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 320,
+      "gridY": 960
     },
     "Exadozer": {
       "monsterKey": "Exadozer",
@@ -25913,6 +26765,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -25982,7 +26835,9 @@
       "title": "Cave Dozer",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 384,
+      "gridY": 960
     },
     "Pharubis": {
       "monsterKey": "Pharubis",
@@ -26003,6 +26858,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -26080,7 +26936,9 @@
       "title": "Desert Deity",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 448,
+      "gridY": 960
     },
     "Corallian": {
       "monsterKey": "Corallian",
@@ -26101,6 +26959,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -26158,7 +27017,9 @@
       "title": "Reef Deity",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 512,
+      "gridY": 960
     },
     "Syberas": {
       "monsterKey": "Syberas",
@@ -26179,6 +27040,7 @@
       "abilities": [
         "default"
       ],
+      "passives": [],
       "moves": [
         "Tackle",
         "FireSpray",
@@ -26256,7 +27118,9 @@
       "title": "Mechanical Weapon",
       "license": "CC0",
       "isFirstStage": true,
-      "isFinalStage": true
+      "isFinalStage": true,
+      "gridX": 576,
+      "gridY": 960
     }
   },
   "abilities": {
@@ -26267,18 +27131,33 @@
     },
     "SuperArmor": {
       "key": "SuperArmor",
-      "name": "",
-      "description": ""
+      "name": "Super Armor",
+      "description": "Reduces Super effective damage by 50%"
     },
     "DangerZone": {
       "key": "DangerZone",
       "name": "Danger Zone",
-      "description": "Same type moves are 50% more powerful at low HP"
+      "description": "Same type moves are 25% more powerful at low HP"
+    },
+    "HealMaster": {
+      "key": "HealMaster",
+      "name": "HealMaster",
+      "description": "Boosts heals 25%"
+    },
+    "multiTasker": {
+      "key": "multiTasker",
+      "name": "Multitasker",
+      "description": "Multi hit moves hit 1 additional time"
     },
     "punchpuller": {
       "key": "punchpuller",
       "name": "Punch Master",
       "description": "Boosts punch moves by 20%"
+    },
+    "StatusMaster": {
+      "key": "StatusMaster",
+      "name": "Status Master",
+      "description": "Deals 25% more damage to enemies with active statuses"
     },
     "Toothy": {
       "key": "Toothy",
@@ -26288,17 +27167,17 @@
     "burnnotice": {
       "key": "burnnotice",
       "name": "Burn Notice",
-      "description": "Inflicts 35% burn on contact"
+      "description": "Inflicts 40% burn on contact"
+    },
+    "roughSkin": {
+      "key": "roughSkin",
+      "name": "Rough Skin",
+      "description": "Damages 10% hp on contact"
     },
     "shocking": {
       "key": "shocking",
       "name": "Shocking",
       "description": "Inflicts 35% shock on contact"
-    },
-    "thornyhide": {
-      "key": "thornyhide",
-      "name": "",
-      "description": ""
     },
     "toxicskin": {
       "key": "toxicskin",
@@ -26315,6 +27194,11 @@
       "name": "Shock Immunity",
       "description": "Immune to Shock and takes 50% from lightning attacks"
     },
+    "NightmareKing": {
+      "key": "NightmareKing",
+      "name": "Nightmare King",
+      "description": "Sleep damages instead of heals"
+    },
     "Bloodthirsty": {
       "key": "Bloodthirsty",
       "name": "Bloodthirsty",
@@ -26328,7 +27212,7 @@
     "rockhead": {
       "key": "rockhead",
       "name": "Rock Head",
-      "description": "Immune to recoil"
+      "description": "Take 75% less damage from recoil"
     },
     "guts": {
       "key": "guts",
@@ -26407,6 +27291,17 @@
     }
   },
   "moves": {
+    "Pursuit": {
+      "key": "Pursuit",
+      "type": "Shadow",
+      "name": "Pursuit",
+      "description": "",
+      "power": 50,
+      "category": "physical",
+      "tags": [
+        "Contact"
+      ]
+    },
     "GroundSlam": {
       "key": "GroundSlam",
       "type": "Ground",
@@ -26418,9 +27313,20 @@
         "Contact"
       ]
     },
+    "Quake Slam": {
+      "key": "Quake Slam",
+      "type": "Ground",
+      "name": "Quake Slam",
+      "description": "",
+      "power": 90,
+      "category": "physical",
+      "tags": [
+        "Contact"
+      ]
+    },
     "RockRoll": {
       "key": "RockRoll",
-      "type": "Ground",
+      "type": "Rock",
       "name": "RockRoll",
       "description": "",
       "power": 20,
@@ -26451,11 +27357,33 @@
         "Contact"
       ]
     },
+    "ShellSmash": {
+      "key": "ShellSmash",
+      "type": "Rock",
+      "name": "ShellSmash",
+      "description": "Lowers Self Attack, Special Attack, Defense, Special Defense by -50%",
+      "power": 0,
+      "category": "status",
+      "tags": [
+        "Contact"
+      ]
+    },
+    "stoneBreaker": {
+      "key": "stoneBreaker",
+      "type": "Rock",
+      "name": "stoneBreaker",
+      "description": "33 Recoil",
+      "power": 110,
+      "category": "physical",
+      "tags": [
+        "Contact"
+      ]
+    },
     "Nuzzle": {
       "key": "Nuzzle",
       "type": "Electric",
       "name": "Nuzzle",
-      "description": "CUSTOM DESCRIPTION",
+      "description": "75% Shock",
       "power": 50,
       "category": "physical",
       "tags": [
@@ -26466,7 +27394,7 @@
       "key": "shockBlast",
       "type": "Electric",
       "name": "shockBlast",
-      "description": "CUSTOM DESCRIPTION",
+      "description": "34% Shock",
       "power": 80,
       "category": "special",
       "tags": []
@@ -26475,19 +27403,8 @@
       "key": "shockSlam",
       "type": "Electric",
       "name": "shockSlam",
-      "description": "CUSTOM DESCRIPTION",
+      "description": "34% Shock",
       "power": 80,
-      "category": "physical",
-      "tags": [
-        "Contact"
-      ]
-    },
-    "stormStrikes": {
-      "key": "stormStrikes",
-      "type": "Electric",
-      "name": "stormStrikes",
-      "description": "CUSTOM DESCRIPTIONCUSTOM DESCRIPTION",
-      "power": 30,
       "category": "physical",
       "tags": [
         "Contact"
@@ -26497,7 +27414,7 @@
       "key": "ThunderWave",
       "type": "Electric",
       "name": "ThunderWave",
-      "description": "CUSTOM DESCRIPTION",
+      "description": "100% Shock",
       "power": 80,
       "category": "status",
       "tags": []
@@ -26506,7 +27423,7 @@
       "key": "voltSwap",
       "type": "Electric",
       "name": "voltSwap",
-      "description": "CUSTOM DESCRIPTIONCUSTOM DESCRIPTION",
+      "description": "10% Shock\nSwitches out after hitting",
       "power": 50,
       "category": "physical",
       "tags": [
@@ -26520,6 +27437,17 @@
       "description": "",
       "power": 40,
       "category": "special",
+      "tags": [
+        "Contact"
+      ]
+    },
+    "flamelance": {
+      "key": "flamelance",
+      "type": "Fire",
+      "name": "flamelance",
+      "description": "10% Burn\nLowers Enemy Defense by -20%",
+      "power": 90,
+      "category": "physical",
       "tags": [
         "Contact"
       ]
@@ -26653,7 +27581,7 @@
       "key": "ShockFist",
       "type": "Electric",
       "name": "ShockFist",
-      "description": "",
+      "description": "20% Shock",
       "power": 60,
       "category": "physical",
       "tags": [
@@ -26889,7 +27817,7 @@
       "key": "Drain",
       "type": "Leaf",
       "name": "Drain",
-      "description": "CUSTOM DESCRIPTION",
+      "description": "50% lifesteal",
       "power": 40,
       "category": "special",
       "tags": []
@@ -26898,7 +27826,7 @@
       "key": "FireSpray",
       "type": "Fire",
       "name": "FireSpray",
-      "description": "CUSTOM DESCRIPTION",
+      "description": "34% Burn",
       "power": 40,
       "category": "special",
       "tags": []
@@ -26925,7 +27853,7 @@
       "key": "IceSpray",
       "type": "Ice",
       "name": "IceSpray",
-      "description": "",
+      "description": "34% Freeze",
       "power": 40,
       "category": "special",
       "tags": []
@@ -26952,7 +27880,7 @@
       "key": "PoisonSting",
       "type": "Poison",
       "name": "PoisonSting",
-      "description": "",
+      "description": "34% Poison",
       "power": 40,
       "category": "special",
       "tags": []
@@ -26979,7 +27907,7 @@
       "key": "ShockSting",
       "type": "Electric",
       "name": "ShockSting",
-      "description": "",
+      "description": "25% Shock",
       "power": 40,
       "category": "special",
       "tags": []
@@ -27024,7 +27952,7 @@
       "key": "gaiaBall",
       "type": "Leaf",
       "name": "gaiaBall",
-      "description": "CUSTOM DESCRIPTION",
+      "description": "",
       "power": 90,
       "category": "special",
       "tags": [
@@ -27035,7 +27963,7 @@
       "key": "Growth",
       "type": "Leaf",
       "name": "Growth",
-      "description": "Raises Enemy Attack, Special Attack by 25%",
+      "description": "Raises Self Attack, Special Attack by 25%",
       "power": 0,
       "category": "status",
       "tags": []
@@ -27062,8 +27990,8 @@
       "key": "lifeSap",
       "type": "Leaf",
       "name": "lifeSap",
-      "description": "CUSTOM DESCRIPTION",
-      "power": 80,
+      "description": "50% lifesteal",
+      "power": 90,
       "category": "special",
       "tags": []
     },
@@ -27071,7 +27999,7 @@
       "key": "MegaDrain",
       "type": "Leaf",
       "name": "MegaDrain",
-      "description": "CUSTOM DESCRIPTION",
+      "description": "50% lifesteal",
       "power": 40,
       "category": "special",
       "tags": []
@@ -27080,7 +28008,7 @@
       "key": "sapStrike",
       "type": "Leaf",
       "name": "sapStrike",
-      "description": "CUSTOM DESCRIPTION",
+      "description": "50% lifesteal",
       "power": 80,
       "category": "physical",
       "tags": [
@@ -27091,19 +28019,30 @@
       "key": "SeedShot",
       "type": "Leaf",
       "name": "SeedShot",
-      "description": "CUSTOM DESCRIPTION",
+      "description": "",
       "power": 20,
       "category": "special",
       "tags": []
     },
-    "VineThrash": {
-      "key": "VineThrash",
+    "SiphonStrikes": {
+      "key": "SiphonStrikes",
       "type": "Leaf",
-      "name": "VineThrash",
-      "description": "CUSTOM DESCRIPTION",
-      "power": 40,
+      "name": "SiphonStrikes",
+      "description": "Hits twice\n0% lifesteal",
+      "power": 35,
       "category": "physical",
       "tags": []
+    },
+    "FreezeBreath": {
+      "key": "FreezeBreath",
+      "type": "Ice",
+      "name": "FreezeBreath",
+      "description": "100% Freeze",
+      "power": 20,
+      "category": "status",
+      "tags": [
+        "Contact"
+      ]
     },
     "GlacialRush": {
       "key": "GlacialRush",
@@ -27111,6 +28050,17 @@
       "name": "GlacialRush",
       "description": "",
       "power": 40,
+      "category": "physical",
+      "tags": [
+        "Contact"
+      ]
+    },
+    "glacierCrash": {
+      "key": "glacierCrash",
+      "type": "Ice",
+      "name": "glacierCrash",
+      "description": "33 Recoil",
+      "power": 110,
       "category": "physical",
       "tags": [
         "Contact"
@@ -27142,7 +28092,7 @@
       "key": "IcicleSpikes",
       "type": "Ice",
       "name": "IcicleSpikes",
-      "description": "CUSTOM DESCRIPTION",
+      "description": "",
       "power": 20,
       "category": "physical",
       "tags": [
@@ -27159,6 +28109,57 @@
       "tags": [
         "Contact"
       ]
+    },
+    "FlameStrikes": {
+      "key": "FlameStrikes",
+      "type": "Fire",
+      "name": "FlameStrikes",
+      "description": "Hits twice\n10% Burn",
+      "power": 35,
+      "category": "physical",
+      "tags": [
+        "Contact"
+      ]
+    },
+    "multidrain": {
+      "key": "multidrain",
+      "type": "Leaf",
+      "name": "multidrain",
+      "description": "Hits twice\n50% lifesteal",
+      "power": 35,
+      "category": "special",
+      "tags": []
+    },
+    "stormStrikes": {
+      "key": "stormStrikes",
+      "type": "Electric",
+      "name": "stormStrikes",
+      "description": "Hits twice\n10% Shock",
+      "power": 35,
+      "category": "physical",
+      "tags": [
+        "Contact"
+      ]
+    },
+    "toxicStrikes": {
+      "key": "toxicStrikes",
+      "type": "Poison",
+      "name": "toxicStrikes",
+      "description": "Hits twice\n10% Poison",
+      "power": 35,
+      "category": "physical",
+      "tags": [
+        "Contact"
+      ]
+    },
+    "VineThrash": {
+      "key": "VineThrash",
+      "type": "Leaf",
+      "name": "VineThrash",
+      "description": "Hits twice",
+      "power": 35,
+      "category": "physical",
+      "tags": []
     },
     "ArmorUp": {
       "key": "ArmorUp",
@@ -27230,11 +28231,31 @@
         "Contact"
       ]
     },
+    "Reckless Charge": {
+      "key": "Reckless Charge",
+      "type": "Beast",
+      "name": "Reckless Charge",
+      "description": "33 Recoil",
+      "power": 100,
+      "category": "physical",
+      "tags": [
+        "Contact"
+      ]
+    },
+    "Rest": {
+      "key": "Rest",
+      "type": "Beast",
+      "name": "Rest",
+      "description": "CUSTOM DESCRIPTION\n100% Sleep",
+      "power": 0,
+      "category": "status",
+      "tags": []
+    },
     "Roar": {
       "key": "Roar",
       "type": "Beast",
       "name": "Roar",
-      "description": "CUSTOM DESCRIPTION",
+      "description": "Switches out after hitting",
       "power": 0,
       "category": "status",
       "tags": []
@@ -27245,6 +28266,17 @@
       "name": "SpeedStrike",
       "description": "",
       "power": 50,
+      "category": "physical",
+      "tags": [
+        "Contact"
+      ]
+    },
+    "Struggle": {
+      "key": "Struggle",
+      "type": "Beast",
+      "name": "Struggle",
+      "description": "100 Recoil",
+      "power": 40,
       "category": "physical",
       "tags": [
         "Contact"
@@ -27281,11 +28313,51 @@
       "category": "status",
       "tags": []
     },
+    "Yawn": {
+      "key": "Yawn",
+      "type": "Beast",
+      "name": "Yawn",
+      "description": "100% Drowsy",
+      "power": 0,
+      "category": "status",
+      "tags": []
+    },
+    "Disable": {
+      "key": "Disable",
+      "type": "Psy",
+      "name": "Disable",
+      "description": "100% Disable",
+      "power": 50,
+      "category": "status",
+      "tags": [
+        "Contact"
+      ]
+    },
+    "Dreamdrain": {
+      "key": "Dreamdrain",
+      "type": "Psy",
+      "name": "Dreamdrain",
+      "description": "CUSTOM DESCRIPTION",
+      "power": 50,
+      "category": "special",
+      "tags": [
+        "Contact"
+      ]
+    },
+    "Psychic": {
+      "key": "Psychic",
+      "type": "Psy",
+      "name": "Psychic",
+      "description": "Lowers Enemy Special Defense by -10%",
+      "power": 90,
+      "category": "special",
+      "tags": []
+    },
     "Bubble Barrage": {
       "key": "Bubble Barrage",
       "type": "Water",
       "name": "Bubble Barrage",
-      "description": "CUSTOM DESCRIPTION",
+      "description": "",
       "power": 20,
       "category": "special",
       "tags": []
@@ -27312,16 +28384,25 @@
       "key": "Rain",
       "type": "Water",
       "name": "Rain",
-      "description": "CUSTOM DESCRIPTION",
+      "description": "",
       "power": 20,
       "category": "status",
       "tags": []
     },
-    "SteamSplash": {
-      "key": "SteamSplash",
+    "steamblast": {
+      "key": "steamblast",
       "type": "Water",
-      "name": "SteamSplash",
-      "description": "CUSTOM DESCRIPTION",
+      "name": "steamblast",
+      "description": "",
+      "power": 90,
+      "category": "special",
+      "tags": []
+    },
+    "steamjet": {
+      "key": "steamjet",
+      "type": "Water",
+      "name": "steamjet",
+      "description": "",
       "power": 60,
       "category": "special",
       "tags": []
@@ -27472,7 +28553,7 @@
       "description": "",
       "monsters": [
         "Jaylet",
-        "Ardy",
+        "Aardy",
         "Pondive",
         "Budaye",
         "Medikit",
@@ -27552,7 +28633,7 @@
       "description": "",
       "monsters": [
         "Rocksnek",
-        "Ardy",
+        "Aardy",
         "Stonifly",
         "SLichen",
         "Boldersaur",
@@ -28049,7 +29130,7 @@
   },
   "stats": {
     "Attack": {
-      "color": "B4202A",
+      "color": "991D2A",
       "key": "Attack",
       "name": "Attack",
       "description": "Determines the power of physical attacks"

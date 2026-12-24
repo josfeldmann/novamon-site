@@ -186,7 +186,7 @@ export default function MonsterPage({ params }: { params: { id: string } }) {
         
 
       <p>
-        <SingleLineList items={monster.abilities} renderItem={(location) => (<GenericLink value={location} basePath="/abilities/" />)}></SingleLineList>
+        <SingleLineList items={monster.passives} renderItem={(location) => (<GenericLink value={location} basePath="/abilities/" />)}></SingleLineList>
       </p> 
         
         <h2>Abilities</h2>

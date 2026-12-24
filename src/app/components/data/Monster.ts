@@ -16,6 +16,7 @@ export class Monster {
     SPEED: number;
   };
   abilities: string[];
+  passives: string[];
   moves: string[];
   evolutions: string | null;
   resistances: {
@@ -47,6 +48,7 @@ export class Monster {
       SPEED: number;
     };
     abilities: string[];
+    passives: string[];
     moves: string[];
     evolutions: string | null;
     resistances:  {
@@ -69,6 +71,7 @@ export class Monster {
     this.monsterType = data.monsterType;
     this.baseStats = data.baseStats;
     this.abilities = data.abilities;
+    this.passives = data.passives;
     this.moves = data.moves;
     this.evolutions = data.evolutions;
     this.resistances = data.resistances;

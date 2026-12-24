@@ -133,10 +133,10 @@
     <loc>https://novamon.org/monsters/Firomenis.html</loc>
   </url>
   <url>
-    <loc>https://novamon.org/monsters/Ardy.html</loc>
+    <loc>https://novamon.org/monsters/Aardy.html</loc>
   </url>
   <url>
-    <loc>https://novamon.org/monsters/Aard.html</loc>
+    <loc>https://novamon.org/monsters/Aardart.html</loc>
   </url>
   <url>
     <loc>https://novamon.org/monsters/Grubane.html</loc>
@@ -832,7 +832,16 @@
     <loc>https://novamon.org/abilities/DangerZone.html</loc>
   </url>
   <url>
+    <loc>https://novamon.org/abilities/HealMaster.html</loc>
+  </url>
+  <url>
+    <loc>https://novamon.org/abilities/multiTasker.html</loc>
+  </url>
+  <url>
     <loc>https://novamon.org/abilities/punchpuller.html</loc>
+  </url>
+  <url>
+    <loc>https://novamon.org/abilities/StatusMaster.html</loc>
   </url>
   <url>
     <loc>https://novamon.org/abilities/Toothy.html</loc>
@@ -841,10 +850,10 @@
     <loc>https://novamon.org/abilities/burnnotice.html</loc>
   </url>
   <url>
-    <loc>https://novamon.org/abilities/shocking.html</loc>
+    <loc>https://novamon.org/abilities/roughSkin.html</loc>
   </url>
   <url>
-    <loc>https://novamon.org/abilities/thornyhide.html</loc>
+    <loc>https://novamon.org/abilities/shocking.html</loc>
   </url>
   <url>
     <loc>https://novamon.org/abilities/toxicskin.html</loc>
@@ -854,6 +863,9 @@
   </url>
   <url>
     <loc>https://novamon.org/abilities/shockImmunity.html</loc>
+  </url>
+  <url>
+    <loc>https://novamon.org/abilities/NightmareKing.html</loc>
   </url>
   <url>
     <loc>https://novamon.org/abilities/Bloodthirsty.html</loc>
@@ -910,7 +922,13 @@
     <loc>https://novamon.org/abilities/swiftswim.html</loc>
   </url>
   <url>
+    <loc>https://novamon.org/moves/Pursuit.html</loc>
+  </url>
+  <url>
     <loc>https://novamon.org/moves/GroundSlam.html</loc>
+  </url>
+  <url>
+    <loc>https://novamon.org/moves/Quake%20Slam.html</loc>
   </url>
   <url>
     <loc>https://novamon.org/moves/RockRoll.html</loc>
@@ -922,6 +940,12 @@
     <loc>https://novamon.org/moves/Sandstorm.html</loc>
   </url>
   <url>
+    <loc>https://novamon.org/moves/ShellSmash.html</loc>
+  </url>
+  <url>
+    <loc>https://novamon.org/moves/stoneBreaker.html</loc>
+  </url>
+  <url>
     <loc>https://novamon.org/moves/Nuzzle.html</loc>
   </url>
   <url>
@@ -931,9 +955,6 @@
     <loc>https://novamon.org/moves/shockSlam.html</loc>
   </url>
   <url>
-    <loc>https://novamon.org/moves/stormStrikes.html</loc>
-  </url>
-  <url>
     <loc>https://novamon.org/moves/ThunderWave.html</loc>
   </url>
   <url>
@@ -941,6 +962,9 @@
   </url>
   <url>
     <loc>https://novamon.org/moves/FlameJet.html</loc>
+  </url>
+  <url>
+    <loc>https://novamon.org/moves/flamelance.html</loc>
   </url>
   <url>
     <loc>https://novamon.org/moves/Sun.html</loc>
@@ -1108,10 +1132,16 @@
     <loc>https://novamon.org/moves/SeedShot.html</loc>
   </url>
   <url>
-    <loc>https://novamon.org/moves/VineThrash.html</loc>
+    <loc>https://novamon.org/moves/SiphonStrikes.html</loc>
+  </url>
+  <url>
+    <loc>https://novamon.org/moves/FreezeBreath.html</loc>
   </url>
   <url>
     <loc>https://novamon.org/moves/GlacialRush.html</loc>
+  </url>
+  <url>
+    <loc>https://novamon.org/moves/glacierCrash.html</loc>
   </url>
   <url>
     <loc>https://novamon.org/moves/Hail.html</loc>
@@ -1124,6 +1154,21 @@
   </url>
   <url>
     <loc>https://novamon.org/moves/Snow%20Roll.html</loc>
+  </url>
+  <url>
+    <loc>https://novamon.org/moves/FlameStrikes.html</loc>
+  </url>
+  <url>
+    <loc>https://novamon.org/moves/multidrain.html</loc>
+  </url>
+  <url>
+    <loc>https://novamon.org/moves/stormStrikes.html</loc>
+  </url>
+  <url>
+    <loc>https://novamon.org/moves/toxicStrikes.html</loc>
+  </url>
+  <url>
+    <loc>https://novamon.org/moves/VineThrash.html</loc>
   </url>
   <url>
     <loc>https://novamon.org/moves/ArmorUp.html</loc>
@@ -1147,10 +1192,19 @@
     <loc>https://novamon.org/moves/LatchOn.html</loc>
   </url>
   <url>
+    <loc>https://novamon.org/moves/Reckless%20Charge.html</loc>
+  </url>
+  <url>
+    <loc>https://novamon.org/moves/Rest.html</loc>
+  </url>
+  <url>
     <loc>https://novamon.org/moves/Roar.html</loc>
   </url>
   <url>
     <loc>https://novamon.org/moves/SpeedStrike.html</loc>
+  </url>
+  <url>
+    <loc>https://novamon.org/moves/Struggle.html</loc>
   </url>
   <url>
     <loc>https://novamon.org/moves/Tackle.html</loc>
@@ -1160,6 +1214,18 @@
   </url>
   <url>
     <loc>https://novamon.org/moves/Unnerve.html</loc>
+  </url>
+  <url>
+    <loc>https://novamon.org/moves/Yawn.html</loc>
+  </url>
+  <url>
+    <loc>https://novamon.org/moves/Disable.html</loc>
+  </url>
+  <url>
+    <loc>https://novamon.org/moves/Dreamdrain.html</loc>
+  </url>
+  <url>
+    <loc>https://novamon.org/moves/Psychic.html</loc>
   </url>
   <url>
     <loc>https://novamon.org/moves/Bubble%20Barrage.html</loc>
@@ -1174,6 +1240,9 @@
     <loc>https://novamon.org/moves/Rain.html</loc>
   </url>
   <url>
-    <loc>https://novamon.org/moves/SteamSplash.html</loc>
+    <loc>https://novamon.org/moves/steamblast.html</loc>
+  </url>
+  <url>
+    <loc>https://novamon.org/moves/steamjet.html</loc>
   </url>
 </urlset>
