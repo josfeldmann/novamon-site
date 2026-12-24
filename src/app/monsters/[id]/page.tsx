@@ -110,8 +110,6 @@ export default function MonsterPage({ params }: { params: { id: string } }) {
 
  const contributors : {contributor: Contributor, credit: string}[] = db.getContributorsFromMonster(monster.contributors);
 
- const ability : Ability = db.getAbility(monster.abilities[0])
-
  const weaknesses : string[] = db.getWeaknesses(monster.resistances);
  const resistances : string[] = db.getResists(monster.resistances);
  const notAffected : string[] = db.getNotAffectedBy(monster.resistances);
@@ -185,14 +183,18 @@ export default function MonsterPage({ params }: { params: { id: string } }) {
 
         
 
-      <p>
-        <SingleLineList items={monster.passives} renderItem={(location) => (<GenericLink value={location} basePath="/abilities/" />)}></SingleLineList>
-      </p> 
+      <div style={{ display: "flex", flexWrap: "wrap" }}>
+        {db.getAbilitiesFromKeyList(monster.passives).map((a) => (
+          <AbilityButton key={a.key} data={a} />
+        ))}
+      </div> 
         
         <h2>Abilities</h2>
-      <p>
-        <SingleLineList items={monster.abilities} renderItem={(location) => (<GenericLink value={location} basePath="/abilities/" />)}></SingleLineList>
-      </p>
+      <div style={{ display: "flex", flexWrap: "wrap" }}>
+        {db.getAbilitiesFromKeyList(monster.abilities).map((a) => (
+          <AbilityButton key={a.key} data={a} />
+        ))}
+      </div>
 
 
       </div>

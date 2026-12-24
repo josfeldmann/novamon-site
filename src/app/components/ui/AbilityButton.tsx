@@ -1,46 +1,29 @@
 import { Ability } from "../data/Ability";
-import { Monster } from "../data/Monster";
-import { MonsterDatabase } from "../data/MonsterDatabase";
-import { MonsterType } from "../data/MonsterType";
-
 
 type AbilityButtonProps = {
   data: Ability;
-  size?: number;
 };
 
-export default function AbilityButton({
-  data,
-  size = 192,
-}: AbilityButtonProps) {
-
-    
-    
-
+export default function AbilityButton({ data }: AbilityButtonProps) {
   return (
-<a href={`/abilities/${data.key}.html`}>
-<div style={
-    {
-        
-        backgroundColor : "blue",
-        padding: "4px 10px 10px 10px",
-        borderRadius: "8px",
-        margin: "4px",
-        
-    }
-}>
-    <h4>{data.name}</h4>
-    <div style={
-        {
-            backgroundColor : "white",
-            color : "black",
-            padding: "4px 10px 4px 10px",
-            borderRadius: "8px"
-        }
-    }>
-        {data.description}
-    </div>
-</div>  
-</a>
-);
+    <a href={`/abilities/${data.key}.html`} title={data.description}>
+      <div
+        style={{
+          borderRadius: "3px",
+          minWidth: "60px",
+          display: "inline-block",
+          backgroundColor: "#5bb8f0",
+          padding: "4px",
+          margin: "2px",
+          border: "1px solid #000",
+          color: "white",
+          textAlign: "center",
+          textShadow:
+            "-1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000",
+        }}
+      >
+        {data.name}
+      </div>
+    </a>
+  );
 }

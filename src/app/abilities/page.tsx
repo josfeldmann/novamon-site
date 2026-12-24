@@ -5,6 +5,8 @@ import styles from "./page.module.css";
 import Link from "next/link";
 import NavBar from "../components/ui/navbar";
 import { Breadcrumbs } from "../components/ui/BreadCrumbs";
+import AbilityButton from "../components/ui/AbilityButton";
+import { MonsterDatabase } from "../components/data/MonsterDatabase";
 
 export const metadata: Metadata = pageMetadata(
   "Abilities",
@@ -34,6 +36,15 @@ export default function AbilitiesPage() {
         <p>
           Abilities are traits that give Novamon special properties in battle. Novamon have one main ability that can be changed, and 1-2 passive abilities that are permanent.
         </p>
+
+        <div style={{ display: "flex", flexWrap: "wrap" }}>
+          {MonsterDatabase.getInstance()
+            .getAllAbilities()
+            .sort((a, b) => a.name.localeCompare(b.name))
+            .map((a) => (
+              <AbilityButton key={a.key} data={a} />
+            ))}
+        </div>
     </div>
 
   );

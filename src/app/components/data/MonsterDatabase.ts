@@ -153,6 +153,10 @@ export class MonsterDatabase {
     return Object.keys(this.moveCategories);
   }
 
+  getAbilitiesFromKeyList(keys: string[]) : Ability[] {
+    return keys.map((k) => this.abilities[k]).filter((a): a is Ability => !!a);
+  }
+
   getAllAbilities() : Ability[] {
     return Object.values(this.abilities);
   }
@@ -367,7 +371,7 @@ export class MonsterDatabase {
   getAllMonstersWithAbility(ability : Ability) {
     const m : Monster[] = [];
     this.getAllMonsters().forEach(element => {
-  if (element.abilities.includes(ability.key)) {
+  if (element.abilities.includes(ability.key) || element.passives?.includes(ability.key)) {
     m.push(element);
   }
   });
